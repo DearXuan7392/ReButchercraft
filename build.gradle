@@ -1,146 +1,44 @@
 plugins {
-    id 'java-library'
-    id 'eclipse'
-    id 'idea'
-    id 'maven-publish'
-    id 'net.neoforged.moddev' version '2.0.42-beta'
+    // 查看 https://fabricmc.net/develop/ 获取新版本
+    id 'net.fabricmc.fabric-loom' version '1.15.5' apply false
+    // 查看 https://projects.neoforged.net/neoforged/moddevgradle 获取新版本
+    id 'net.neoforged.moddev' version '2.0.141' apply false
 }
 
-tasks.named('wrapper', Wrapper).configure {
-    // Define wrapper values here so as to not have to always do so when updating gradlew.properties.
-    // Switching this to Wrapper.DistributionType.ALL will download the full gradle sources that comes with
-    // documentation attached on cursor hover of gradle classes and methods. However, this comes with increased
-    // file size for Gradle. If you do switch this to ALL, run the Gradle wrapper task twice afterwards.
-    // (Verify by checking gradle/wrapper/gradle-wrapper.properties to see if distributionUrl now points to `-all`)
-    distributionType = Wrapper.DistributionType.BIN
-}
-
-version = mod_version
-group = mod_group_id
-
-repositories {
-    maven {
-        name = "BlameJared" // JEI
-        url = "https://maven.blamejared.com/"
-    }
-    maven {
-        name = "TerraformersMC" // EMI
-        url = "https://maven.terraformersmc.com/"
-    }
-}
-
-base {
-    archivesName = mod_id
-}
-
-// Mojang ships Java 21 to end users starting in 1.20.5, so mods should target Java 21.
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
-
-neoForge {
-    version = project.neo_version
-
-    parchment {
-        mappingsVersion = project.parchment_mappings_version
-        minecraftVersion = project.parchment_minecraft_version
-    }
-
-    accessTransformers = project.files('src/main/resources/META-INF/accesstransformer.cfg')
-
-    runs {
-        client {
-            client()
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
-        }
-
-        server {
-            server()
-            programArgument '--nogui'
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
-        }
-
-        data {
-            data()
-            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
-        }
-
-        configureEach {
-            systemProperty 'forge.logging.markers', 'REGISTRIES'
-            logLevel = org.slf4j.event.Level.DEBUG
-        }
-    }
-
-    mods {
-        "${mod_id}" {
-            sourceSet(sourceSets.main)
-        }
-    }
-}
-
-sourceSets.main.resources { srcDir 'src/generated/resources' }
-
-configurations {
-    runtimeClasspath.extendsFrom localRuntime
-}
-
-dependencies {
-    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
-    compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
-    localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
-
-    compileOnly "dev.emi:emi-neoforge:${emi_version}+${minecraft_version}:api"
-//    localRuntime "dev.emi:emi-neoforge:${emi_version}+${minecraft_version}"
-}
-
-// This block of code expands all declared replace properties in the specified resource targets.
-// A missing property will result in an error. Properties are expanded using ${} Groovy notation.
-var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
-    var replaceProperties = [
-            minecraft_version_range: minecraft_version_range,
-            neo_version_range      : neo_version_range,
-            loader_version_range   : loader_version_range,
-            mod_id                 : mod_id,
-            mod_name               : mod_name,
-            mod_license            : mod_license,
-            mod_version            : mod_version,
-            mod_credits            : mod_credits,
-            mod_authors            : mod_authors,
-            mod_description        : mod_description,
-            mod_url                : mod_url,
-            mod_issue_tracker_url  : mod_issue_tracker_url,
-            jei_version_range      : jei_version_range,
-            emi_version_range      : emi_version_range
-    ]
-    inputs.properties replaceProperties
-    expand replaceProperties
-    from "src/main/templates"
-    into "build/generated/sources/modMetadata"
-}
-// Include the output of "generateModMetadata" as an input directory for the build
-// this works with both building through Gradle and the IDE.
-sourceSets.main.resources.srcDir generateModMetadata
-// To avoid having to run "generateModMetadata" manually, make it run on every project reload
-neoForge.ideSyncTask generateModMetadata
-
-publishing {
-    publications {
-        register('mavenJava', MavenPublication) {
-            from components.java
-        }
-    }
+allprojects {
     repositories {
+        mavenCentral()
+
         maven {
-            url "file://${project.projectDir}/mcmodsrepo"
+            name = "Fabric"
+            url = "https://maven.fabricmc.net/"
+        }
+
+        maven {
+            name = "BlameJared" // JEI
+            url = "https://maven.blamejared.com/"
+        }
+
+        maven {
+            name = "Modrinth"
+            url = "https://api.modrinth.com/maven"
         }
     }
 }
 
-tasks.withType(JavaCompile).configureEach {
-    options.encoding = 'UTF-8'
-}
+subprojects { subproject ->
+    if (subproject.name == 'fabric' || subproject.name == 'neoforge') {
+        def targetOutputDir = rootProject.layout.projectDirectory.dir("target/${project.version}+mc${project.minecraft_version}")
 
-idea {
-    module {
-        downloadSources = true
-        downloadJavadoc = true
+        // 配置所有打包任务的输出文件名
+        subproject.tasks.matching {
+            it.name in ['jar', 'remapJar', 'sourcesJar', 'remapSourcesJar', 'javadocJar']
+        }.configureEach { task ->
+            def suffix = ''
+            if (task.name in ['sourcesJar', 'remapSourcesJar']) suffix = '-sources'
+            else if (task.name == 'javadocJar') suffix = '-javadoc'
+            archiveFileName = "${project.mod_id}-${project.version}+mc${project.minecraft_version}-${subproject.name}${suffix}.jar"
+            destinationDirectory = targetOutputDir
+        }
     }
 }
