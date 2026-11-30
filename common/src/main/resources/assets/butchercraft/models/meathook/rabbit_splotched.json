@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 32],
 	"textures": {
-		"0": "entity/rabbit/white_splotched",
-		"particle": "entity/rabbit/white_splotched"
+		"0": "minecraft:entity/rabbit/rabbit_white_splotched",
+		"particle": "minecraft:entity/rabbit/rabbit_white_splotched"
 	},
 	"elements": [
 		{

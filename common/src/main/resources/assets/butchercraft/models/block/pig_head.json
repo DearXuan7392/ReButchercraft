@@ -5,8 +5,8 @@
     32
   ],
   "textures": {
-    "0": "entity/pig/pig",
-    "particle": "entity/pig/pig"
+    "0": "butchercraft:entity/pig",
+    "particle": "butchercraft:entity/pig"
   },
   "elements": [
     {

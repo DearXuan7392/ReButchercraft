@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 32],
 	"textures": {
-		"0": "entity/rabbit/black",
-		"particle": "entity/rabbit/black"
+		"0": "minecraft:entity/rabbit/rabbit_black",
+		"particle": "minecraft:entity/rabbit/rabbit_black"
 	},
 	"elements": [
 		{

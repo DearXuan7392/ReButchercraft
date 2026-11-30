@@ -27,7 +27,6 @@ loom {
             setConfigName('Fabric Client')
             ideConfigGenerated(true)
             runDir('runs/client')
-            programArgs '--quickPlaySingleplayer', '新的世界'
         }
         server {
             server()

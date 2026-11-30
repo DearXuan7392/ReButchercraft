@@ -4,8 +4,8 @@
 	"texture_size": [64, 64],
 	"render_type": "cutout",
 	"textures": {
-		"0": "entity/goat/goat",
-		"particle": "entity/goat/goat"
+		"0": "butchercraft:entity/goat",
+		"particle": "butchercraft:entity/goat"
 	},
 	"elements": [
 		{
