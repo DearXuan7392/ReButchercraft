@@ -16,7 +16,6 @@ public class Butchercraft {
 
 	/** 各端入口在生命周期初始化阶段调用. */
 	public static void init() {
-		ButchercraftBlocks.setup();
 		ButchercraftVillagers.fillTradeData();
 	}
 

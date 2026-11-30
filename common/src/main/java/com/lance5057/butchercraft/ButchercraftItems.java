@@ -43,16 +43,12 @@ import com.lance5057.butchercraft.platform.RegistrySupplier;
 
 public class ButchercraftItems {
 
-	public static void setup() {
-
-	}
-
 	public static final Registrar<Item> ITEMS = new Registrar<>(Registries.ITEM);
 
-	public static final RegistrySupplier<Item> BUTCHER_KNIFE = ITEMS.register("butcher_knife", regKey -> new ButcherKnifeItem(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */.durability(250)));
-	public static final RegistrySupplier<Item> SKINNING_KNIFE = ITEMS.register("skinning_knife", regKey -> new KnifeItem(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */.durability(250)));
-	public static final RegistrySupplier<Item> BONE_SAW = ITEMS.register("bone_saw", regKey -> new KnifeItem(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */.durability(250)));
-	public static final RegistrySupplier<Item> GUT_KNIFE = ITEMS.register("gut_knife", regKey -> new KnifeItem(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */.durability(250)));
+	public static final RegistrySupplier<Item> BUTCHER_KNIFE = ITEMS.register("butcher_knife", regKey -> new ButcherKnifeItem(new Item.Properties().setId(regKey).durability(250)));
+	public static final RegistrySupplier<Item> SKINNING_KNIFE = ITEMS.register("skinning_knife", regKey -> new KnifeItem(new Item.Properties().setId(regKey).durability(250)));
+	public static final RegistrySupplier<Item> BONE_SAW = ITEMS.register("bone_saw", regKey -> new KnifeItem(new Item.Properties().setId(regKey).durability(250)));
+	public static final RegistrySupplier<Item> GUT_KNIFE = ITEMS.register("gut_knife", regKey -> new KnifeItem(new Item.Properties().setId(regKey).durability(250)));
 
 	public static final RegistrySupplier<BlockItem> HOOK_BLOCK_ITEM = ITEMS.register("meat_hook_item", regKey -> new BlockItem(ButchercraftBlocks.MEAT_HOOK.get(), new Item.Properties().setId(regKey)));
 
@@ -246,13 +242,13 @@ public class ButchercraftItems {
 	public static final RegistrySupplier<BlockItem> TAXIDERMY_WHITE_RABBIT_ITEM_BLOCK = ITEMS.register("taxidermy_white_rabbit_item_block", regKey -> new BlockItem(ButchercraftBlocks.TAXIDERMY_WHITE_RABBIT_BLOCK.get(), new Item.Properties().setId(regKey)));
 	public static final RegistrySupplier<BlockItem> TAXIDERMY_SPLOTCHED_RABBIT_ITEM_BLOCK = ITEMS.register("taxidermy_splotched_rabbit_item_block", regKey -> new BlockItem(ButchercraftBlocks.TAXIDERMY_SPLOTCHED_RABBIT_BLOCK.get(), new Item.Properties().setId(regKey)));
 
-	public static final RegistrySupplier<Item> LEATHER_SCRAP = ITEMS.register("leather_scrap", regKey -> new Item(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */));
-	public static final RegistrySupplier<Item> LEATHER_CORD = ITEMS.register("leather_cord", regKey -> new Item(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */));
-	public static final RegistrySupplier<Item> FAT = ITEMS.register("fat", regKey -> new Item(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */));
-	public static final RegistrySupplier<Item> SINEW = ITEMS.register("sinew", regKey -> new Item(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */));
-	public static final RegistrySupplier<Item> HORN = ITEMS.register("horn", regKey -> new Item(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */));
-	public static final RegistrySupplier<Item> LARD = ITEMS.register("lard", regKey -> new Item(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */));
-	public static final RegistrySupplier<Item> GELATIN = ITEMS.register("gelatin", regKey -> new Item(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */));
+	public static final RegistrySupplier<Item> LEATHER_SCRAP = ITEMS.register("leather_scrap", regKey -> new Item(new Item.Properties().setId(regKey)));
+	public static final RegistrySupplier<Item> LEATHER_CORD = ITEMS.register("leather_cord", regKey -> new Item(new Item.Properties().setId(regKey)));
+	public static final RegistrySupplier<Item> FAT = ITEMS.register("fat", regKey -> new Item(new Item.Properties().setId(regKey)));
+	public static final RegistrySupplier<Item> SINEW = ITEMS.register("sinew", regKey -> new Item(new Item.Properties().setId(regKey)));
+	public static final RegistrySupplier<Item> HORN = ITEMS.register("horn", regKey -> new Item(new Item.Properties().setId(regKey)));
+	public static final RegistrySupplier<Item> LARD = ITEMS.register("lard", regKey -> new Item(new Item.Properties().setId(regKey)));
+	public static final RegistrySupplier<Item> GELATIN = ITEMS.register("gelatin", regKey -> new Item(new Item.Properties().setId(regKey)));
 
 	public static final RegistrySupplier<BlockItem> BEEF_BLOCK_ITEM = ITEMS.register("beef_block_item", regKey -> new BlockItem(ButchercraftBlocks.BEEF_BLOCK.get(), new Item.Properties().setId(regKey)));
 	public static final RegistrySupplier<BlockItem> COOKED_BEEF_BLOCK_ITEM = ITEMS.register("cooked_beef_block_item", regKey -> new BlockItem(ButchercraftBlocks.COOKED_BEEF_BLOCK.get(), new Item.Properties().setId(regKey)));
@@ -289,10 +285,6 @@ public class ButchercraftItems {
 
 	// BLOOD_FLUID_BUCKET 已移至 neoforge 端 ButchercraftFluids (依赖 NeoForge 流体体系)
 	public static final RegistrySupplier<Item> BLOOD_FLUID_BOTTLE = ITEMS.register("blood_fluid_bottle", regKey -> new Item(new Item.Properties().setId(regKey).craftRemainder(Items.GLASS_BOTTLE).stacksTo(16)));
-
-//	public static final RegistrySupplier<Item> TANNING_FLUID_BUCKET = ITEMS.register("tanning_fluid_bucket",
-//			() -> new BucketItem(ButchercraftFluids.TANNING_FLUID,
-//					new Item.Properties().setId(regKey).craftRemainder(Items.BUCKET).stacksTo(1)));
 
 	public static final RegistrySupplier<Item> COW_HEAD_ITEM = ITEMS.register("cow_head_item", regKey -> new StandingAndWallBlockItem(ButchercraftBlocks.COW_HEAD.get(),
 					ButchercraftBlocks.COW_HEAD_WALL.get(), Direction.DOWN, (new Item.Properties().setId(regKey)).rarity(Rarity.UNCOMMON)));

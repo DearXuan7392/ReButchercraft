@@ -37,10 +37,6 @@ import com.lance5057.butchercraft.platform.RegistrySupplier;
 
 public class ButchercraftBlocks {
 
-	public static void setup() {
-		// 26.1 可燃性注册改由各端处理 (NeoForge 事件, Fabric 数据映射), 见 neoforge 端 ButchercraftNeoForge
-	}
-
 	public static final Registrar<Block> BLOCKS = new Registrar<>(Registries.BLOCK);
 
 	public static final RegistrySupplier<MeatHookBlock> MEAT_HOOK = BLOCKS.register("meat_hook",
