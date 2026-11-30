@@ -2,51 +2,15 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:chicken/raw",
-      "subtracted": "butchercraft:ground_chicken"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:chicken/raw",
-      "subtracted": "butchercraft:ground_chicken"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:chicken/raw",
-      "subtracted": "butchercraft:ground_chicken"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:chicken/raw",
-      "subtracted": "butchercraft:ground_chicken"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:chicken/raw",
-      "subtracted": "butchercraft:ground_chicken"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:chicken/raw",
-      "subtracted": "butchercraft:ground_chicken"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:chicken/raw",
-      "subtracted": "butchercraft:ground_chicken"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:chicken/raw",
-      "subtracted": "butchercraft:ground_chicken"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:chicken/raw",
-      "subtracted": "butchercraft:ground_chicken"
-    }
+    "#c:chicken/raw",
+    "#c:chicken/raw",
+    "#c:chicken/raw",
+    "#c:chicken/raw",
+    "#c:chicken/raw",
+    "#c:chicken/raw",
+    "#c:chicken/raw",
+    "#c:chicken/raw",
+    "#c:chicken/raw"
   ],
   "result": {
     "count": 1,

@@ -2,51 +2,15 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:beef/raw",
-      "subtracted": "butchercraft:ground_beef"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:beef/raw",
-      "subtracted": "butchercraft:ground_beef"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:beef/raw",
-      "subtracted": "butchercraft:ground_beef"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:beef/raw",
-      "subtracted": "butchercraft:ground_beef"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:beef/raw",
-      "subtracted": "butchercraft:ground_beef"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:beef/raw",
-      "subtracted": "butchercraft:ground_beef"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:beef/raw",
-      "subtracted": "butchercraft:ground_beef"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:beef/raw",
-      "subtracted": "butchercraft:ground_beef"
-    },
-    {
-      "neoforge:ingredient_type": "neoforge:difference",
-      "base": "#c:beef/raw",
-      "subtracted": "butchercraft:ground_beef"
-    }
+    "#c:beef/raw",
+    "#c:beef/raw",
+    "#c:beef/raw",
+    "#c:beef/raw",
+    "#c:beef/raw",
+    "#c:beef/raw",
+    "#c:beef/raw",
+    "#c:beef/raw",
+    "#c:beef/raw"
   ],
   "result": {
     "count": 1,

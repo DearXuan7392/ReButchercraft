@@ -29,21 +29,17 @@ import com.lance5057.butchercraft.items.WolfFoodSpecialItem;
 import net.minecraft.core.Direction;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.network.chat.Component;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.BucketItem;
-import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.StandingAndWallBlockItem;
 import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.item.equipment.ArmorType;
 import com.lance5057.butchercraft.platform.Registrar;
 import com.lance5057.butchercraft.platform.RegistrySupplier;
-import com.lance5057.butchercraft.platform.Registrar;
 
 public class ButchercraftItems {
 
@@ -51,11 +47,7 @@ public class ButchercraftItems {
 
 	}
 
-	public static final Registrar<CreativeModeTab> CREATIVE_MODE_TABS = new Registrar<>(Registries.CREATIVE_MODE_TAB);
 	public static final Registrar<Item> ITEMS = new Registrar<>(Registries.ITEM);
-
-	public static final RegistrySupplier<CreativeModeTab> BUTCHER_TAB = CREATIVE_MODE_TABS.register("items", regKey -> CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0).title(Component.translatable("itemGroup.butchercraft.items"))
-					.icon(() -> new ItemStack(ButchercraftItems.BUTCHER_KNIFE.get())).build());
 
 	public static final RegistrySupplier<Item> BUTCHER_KNIFE = ITEMS.register("butcher_knife", regKey -> new ButcherKnifeItem(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */.durability(250)));
 	public static final RegistrySupplier<Item> SKINNING_KNIFE = ITEMS.register("skinning_knife", regKey -> new KnifeItem(new Item.Properties().setId(regKey)/* .tab(ButchercraftItems.BUTCHER_TAB) */.durability(250)));

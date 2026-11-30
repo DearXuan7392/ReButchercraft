@@ -1,5 +1,8 @@
 {
   "values": [
-    "butchercraft:blood_fluid"
+    {
+      "id": "butchercraft:blood_fluid",
+      "required": false
+    }
   ]
 }

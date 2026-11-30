@@ -3,6 +3,7 @@ package com.lance5057.butchercraft;
 import com.lance5057.butchercraft.capabilities.AnimalCareProvider;
 import com.lance5057.butchercraft.platform.items.BlockEntityItemHandlerAdapter;
 
+import com.lance5057.butchercraft.ButchercraftCreativeTabs;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -55,27 +56,11 @@ public class ButchercraftModEvents {
 	@SubscribeEvent
 	public static void buildContents(BuildCreativeModeTabContentsEvent event) {
 		if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
-			event.accept(ButchercraftItems.COW_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.COW_SKULL_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.SHEEP_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.SHEEP_SKULL_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.PIG_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.PIG_SKULL_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.GOAT_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.GOAT_SKULL_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.CHICKEN_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.CHICKEN_SKULL_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.RABBIT_BROWN_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.RABBIT_BLACK_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.RABBIT_GOLD_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.RABBIT_SALT_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.RABBIT_SPLOTCHED_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.RABBIT_WHITE_HEAD_ITEM::get);
-			event.accept(ButchercraftItems.RABBIT_SKULL_HEAD_ITEM::get);
+			ButchercraftCreativeTabs.acceptSkullItems(event::accept);
 		}
 
-		if (event.getTabKey().identifier().getPath().equals("items") && event.getTabKey().identifier().getNamespace().equals(Butchercraft.MOD_ID)) {
-			ButchercraftItems.ITEMS.entries().forEach(sup -> event.accept(new ItemStack(sup.get())));
+		if (event.getTabKey() == ButchercraftCreativeTabs.BUTCHER_TAB.key()) {
+			ButchercraftCreativeTabs.acceptTabItems(event::accept);
 		}
 	}
 

@@ -25,7 +25,7 @@ public class Butchercraft {
 	public static void touchRegistrars() {
 		var ignore1 = ButchercraftBlocks.BLOCKS;
 		var ignore2 = ButchercraftItems.ITEMS;
-		var ignore3 = ButchercraftItems.CREATIVE_MODE_TABS;
+		var ignore3 = ButchercraftCreativeTabs.CREATIVE_MODE_TABS;
 		var ignore4 = ButchercraftBlockEntities.BLOCK_ENTITIES;
 		var ignore5 = ButchercraftRecipes.RECIPE_TYPES;
 		var ignore6 = ButchercraftRecipeSerializers.RECIPE_SERIALIZERS;
