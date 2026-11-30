@@ -84,8 +84,8 @@ jobs:
 
           # 双端 jar, 自动排除 sources/javadoc (主 jar 不带后缀, 不会误匹配)
           files: |
-            target/*/butchercraft-*+mc*-fabric.jar
-            target/*/butchercraft-*+mc*-neoforge.jar
+            target/*/ReButchercraft-*+mc*-fabric.jar
+            target/*/ReButchercraft-*+mc*-neoforge.jar
 
           # fabric.mod.json 只能推断出 fabric, neoforge 需显式声明
           loaders: |
