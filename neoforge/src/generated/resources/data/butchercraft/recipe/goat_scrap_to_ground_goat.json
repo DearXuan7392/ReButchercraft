@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:grinder",
-  "attachment": {
-    "item": "butchercraft:grinder_tip"
-  },
+  "attachment": "butchercraft:grinder_tip",
   "grinds": 4,
-  "ingredient": {
-    "item": "butchercraft:goat_scraps"
-  },
+  "ingredient": "butchercraft:goat_scraps",
   "ingredientCount": 1,
   "result": {
     "count": 2,

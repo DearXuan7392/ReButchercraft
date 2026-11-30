@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "H": {
-      "item": "butchercraft:cow_head_item"
-    },
-    "L": {
-      "item": "butchercraft:cow_hide"
-    },
-    "S": {
-      "tag": "c:strings"
-    }
+    "H": "butchercraft:cow_head_item",
+    "L": "butchercraft:cow_hide",
+    "S": "#c:strings"
   },
   "pattern": [
     " H ",

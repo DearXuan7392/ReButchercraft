@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "P": {
-      "item": "minecraft:paper"
-    }
+    "P": "minecraft:paper"
   },
   "pattern": [
     "PPP",

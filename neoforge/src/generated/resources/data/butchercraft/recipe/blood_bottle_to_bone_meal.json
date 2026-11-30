@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:bone_meal"
-    },
-    {
-      "item": "butchercraft:blood_fluid_bottle"
-    }
+    "minecraft:bone_meal",
+    "butchercraft:blood_fluid_bottle"
   ],
   "result": {
     "count": 3,

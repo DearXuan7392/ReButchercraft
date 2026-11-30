@@ -3,9 +3,7 @@
   "category": "food",
   "cookingtime": 600,
   "experience": 0.35,
-  "ingredient": {
-    "item": "butchercraft:rabbit_thigh"
-  },
+  "ingredient": "butchercraft:rabbit_thigh",
   "result": {
     "count": 1,
     "id": "butchercraft:cooked_rabbit_thigh"

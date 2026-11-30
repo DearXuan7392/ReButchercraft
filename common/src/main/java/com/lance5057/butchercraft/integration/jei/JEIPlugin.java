@@ -43,10 +43,10 @@ public class JEIPlugin implements IModPlugin {
 
 	@Override
 	public void registerRecipeCatalysts(IRecipeCatalystRegistration registry) {
-		registry.addRecipeCatalyst(new ItemStack(ButchercraftItems.BUTCHER_BLOCK_BLOCK_ITEM.get()),
-				ButcherBlockRecipeCategory.TYPE);
-		registry.addRecipeCatalyst(new ItemStack(ButchercraftItems.HOOK_BLOCK_ITEM.get()), MeatHookRecipeCategory.TYPE);
-		registry.addRecipeCatalyst(new ItemStack(ButchercraftItems.GRINDER_BLOCK_ITEM.get()),
-				GrinderRecipeCategory.TYPE);
+		registry.addCraftingStation(ButcherBlockRecipeCategory.TYPE,
+				new ItemStack(ButchercraftItems.BUTCHER_BLOCK_BLOCK_ITEM.get()));
+		registry.addCraftingStation(MeatHookRecipeCategory.TYPE, new ItemStack(ButchercraftItems.HOOK_BLOCK_ITEM.get()));
+		registry.addCraftingStation(GrinderRecipeCategory.TYPE,
+				new ItemStack(ButchercraftItems.GRINDER_BLOCK_ITEM.get()));
 	}
 }

@@ -3,85 +3,49 @@
   "category": "misc",
   "ingredients": [
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/cooked",
+      "subtracted": "butchercraft:cooked_ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/cooked",
+      "subtracted": "butchercraft:cooked_ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/cooked",
+      "subtracted": "butchercraft:cooked_ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/cooked",
+      "subtracted": "butchercraft:cooked_ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/cooked",
+      "subtracted": "butchercraft:cooked_ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/cooked",
+      "subtracted": "butchercraft:cooked_ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/cooked",
+      "subtracted": "butchercraft:cooked_ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/cooked",
+      "subtracted": "butchercraft:cooked_ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/cooked",
+      "subtracted": "butchercraft:cooked_ground_lamb"
     }
   ],
   "result": {

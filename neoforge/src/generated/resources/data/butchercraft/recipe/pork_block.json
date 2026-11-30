@@ -3,85 +3,49 @@
   "category": "misc",
   "ingredients": [
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:pork/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_pork"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:pork/raw",
+      "subtracted": "butchercraft:ground_pork"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:pork/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_pork"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:pork/raw",
+      "subtracted": "butchercraft:ground_pork"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:pork/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_pork"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:pork/raw",
+      "subtracted": "butchercraft:ground_pork"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:pork/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_pork"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:pork/raw",
+      "subtracted": "butchercraft:ground_pork"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:pork/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_pork"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:pork/raw",
+      "subtracted": "butchercraft:ground_pork"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:pork/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_pork"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:pork/raw",
+      "subtracted": "butchercraft:ground_pork"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:pork/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_pork"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:pork/raw",
+      "subtracted": "butchercraft:ground_pork"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:pork/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_pork"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:pork/raw",
+      "subtracted": "butchercraft:ground_pork"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:pork/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_pork"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:pork/raw",
+      "subtracted": "butchercraft:ground_pork"
     }
   ],
   "result": {

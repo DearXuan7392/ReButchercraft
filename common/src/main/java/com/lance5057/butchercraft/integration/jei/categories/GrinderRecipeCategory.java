@@ -12,8 +12,8 @@ import mezz.jei.api.gui.ingredient.IRecipeSlotsView;
 import mezz.jei.api.helpers.IGuiHelper;
 import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.RecipeIngredientRole;
-import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.recipe.category.IRecipeCategory;
+import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
@@ -22,7 +22,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 
 public class GrinderRecipeCategory implements IRecipeCategory<GrinderRecipe> {
-	public static final RecipeType<GrinderRecipe> TYPE = RecipeType.create(Butchercraft.MOD_ID, "grinder",
+	public static final IRecipeType<GrinderRecipe> TYPE = IRecipeType.create(Butchercraft.MOD_ID, "grinder",
 			GrinderRecipe.class);
 	private final Component localizedName;
 	private final IDrawable icon;
@@ -34,7 +34,7 @@ public class GrinderRecipeCategory implements IRecipeCategory<GrinderRecipe> {
 	}
 
 	@Override
-	public RecipeType<GrinderRecipe> getRecipeType() {
+	public IRecipeType<GrinderRecipe> getRecipeType() {
 		return TYPE;
 	}
 
@@ -67,7 +67,7 @@ public class GrinderRecipeCategory implements IRecipeCategory<GrinderRecipe> {
 		builder.addSlot(RecipeIngredientRole.INPUT, this.getWidth() / 2 - 17, 11)
 				.add(input);
 		builder.addSlot(RecipeIngredientRole.INPUT, this.getWidth() / 2 + 27, 50)
-				.addIngredients(attachment);
+				.add(attachment);
 		if (attachment.test(new ItemStack(ButchercraftItems.EXTRUDER_TIP.get())))
 			builder.addSlot(RecipeIngredientRole.INPUT, this.getWidth() / 2 + 27 , 28)
 					.add(Ingredient.of(net.minecraft.core.registries.BuiltInRegistries.ITEM.getOrThrow(ButchercraftItemTags.SAUSAGE_CASING)));

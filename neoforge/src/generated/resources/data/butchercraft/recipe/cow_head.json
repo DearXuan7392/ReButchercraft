@@ -1,33 +1,15 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:cow_head_item"
-  },
+  "carcass": "butchercraft:cow_head_item",
   "jei": [
-    {
-      "item": "butchercraft:eyeball"
-    },
-    {
-      "item": "butchercraft:brain"
-    },
-    {
-      "item": "butchercraft:tongue"
-    },
-    {
-      "item": "butchercraft:horn"
-    },
-    {
-      "item": "butchercraft:cow_skull_head_item"
-    },
-    {
-      "item": "butchercraft:beef_scraps"
-    },
-    {
-      "item": "butchercraft:leather_scrap"
-    },
-    {
-      "item": "butchercraft:ear"
-    }
+    "butchercraft:eyeball",
+    "butchercraft:brain",
+    "butchercraft:tongue",
+    "butchercraft:horn",
+    "butchercraft:cow_skull_head_item",
+    "butchercraft:beef_scraps",
+    "butchercraft:leather_scrap",
+    "butchercraft:ear"
   ],
   "tools": [
     {
@@ -132,9 +114,7 @@
           "location": "butchercraft:gut_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:gut_knife"
-      },
+      "tool": "butchercraft:gut_knife",
       "uses": 4
     }
   ]

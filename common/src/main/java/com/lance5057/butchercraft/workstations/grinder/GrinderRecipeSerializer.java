@@ -6,7 +6,6 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 
@@ -17,7 +16,7 @@ public class GrinderRecipeSerializer {
 					Ingredient.CODEC.fieldOf("ingredient").forGetter(GrinderRecipe::ingredient),
 					Codec.INT.fieldOf("ingredientCount").forGetter(GrinderRecipe::count),
 					Ingredient.CODEC.fieldOf("attachment").forGetter(GrinderRecipe::attachment),
-					ItemStack.CODEC.fieldOf("result").forGetter(GrinderRecipe::result),
+					ResultSpec.CODEC.fieldOf("result").forGetter(GrinderRecipe::resultSpec),
 					Codec.INT.fieldOf("grinds").forGetter(GrinderRecipe::grinds)
 			).apply(inst, GrinderRecipe::new)
 	);
@@ -29,9 +28,9 @@ public class GrinderRecipeSerializer {
 		Ingredient ingredient = Ingredient.CONTENTS_STREAM_CODEC.decode(pBuffer);
 		int c = pBuffer.readInt();
 		Ingredient attachment = Ingredient.CONTENTS_STREAM_CODEC.decode(pBuffer);
-		ItemStack itemstack = ItemStack.STREAM_CODEC.decode(pBuffer);
+		ResultSpec result = ResultSpec.STREAM_CODEC.decode(pBuffer);
 		int g = pBuffer.readInt();
-		return new GrinderRecipe(s, ingredient, c, attachment, itemstack, g);
+		return new GrinderRecipe(s, ingredient, c, attachment, result, g);
 	}
 
 	private static void write(RegistryFriendlyByteBuf pBuffer, GrinderRecipe pRecipe) {
@@ -39,7 +38,7 @@ public class GrinderRecipeSerializer {
 		Ingredient.CONTENTS_STREAM_CODEC.encode(pBuffer, pRecipe.ingredient());
 		pBuffer.writeInt(pRecipe.count());
 		Ingredient.CONTENTS_STREAM_CODEC.encode(pBuffer, pRecipe.attachment());
-		ItemStack.STREAM_CODEC.encode(pBuffer, pRecipe.result());
+		ResultSpec.STREAM_CODEC.encode(pBuffer, pRecipe.resultSpec());
 		pBuffer.writeInt(pRecipe.grinds());
 	}
 }

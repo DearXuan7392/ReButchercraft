@@ -1,18 +1,10 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:tripe"
-  },
+  "carcass": "butchercraft:tripe",
   "jei": [
-    {
-      "item": "butchercraft:casing"
-    },
-    {
-      "item": "butchercraft:fat"
-    },
-    {
-      "item": "butchercraft:sinew"
-    }
+    "butchercraft:casing",
+    "butchercraft:fat",
+    "butchercraft:sinew"
   ],
   "tools": [
     {
@@ -124,9 +116,7 @@
           "location": "butchercraft:skinning_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:skinning_knife"
-      },
+      "tool": "butchercraft:skinning_knife",
       "uses": 4
     },
     {
@@ -248,9 +238,7 @@
           "location": "minecraft:water_bucket"
         }
       ],
-      "tool": {
-        "item": "minecraft:water_bucket"
-      },
+      "tool": "minecraft:water_bucket",
       "uses": 1
     }
   ]

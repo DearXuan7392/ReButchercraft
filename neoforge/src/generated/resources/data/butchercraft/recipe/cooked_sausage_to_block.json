@@ -2,33 +2,15 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "butchercraft:cooked_sausage"
-    },
-    {
-      "item": "butchercraft:cooked_sausage"
-    },
-    {
-      "item": "butchercraft:cooked_sausage"
-    },
-    {
-      "item": "butchercraft:cooked_sausage"
-    },
-    {
-      "item": "butchercraft:cooked_sausage"
-    },
-    {
-      "item": "butchercraft:cooked_sausage"
-    },
-    {
-      "item": "butchercraft:cooked_sausage"
-    },
-    {
-      "item": "butchercraft:cooked_sausage"
-    },
-    {
-      "item": "butchercraft:cooked_sausage"
-    }
+    "butchercraft:cooked_sausage",
+    "butchercraft:cooked_sausage",
+    "butchercraft:cooked_sausage",
+    "butchercraft:cooked_sausage",
+    "butchercraft:cooked_sausage",
+    "butchercraft:cooked_sausage",
+    "butchercraft:cooked_sausage",
+    "butchercraft:cooked_sausage",
+    "butchercraft:cooked_sausage"
   ],
   "result": {
     "count": 1,

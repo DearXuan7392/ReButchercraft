@@ -1,27 +1,13 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:rabbit_brown_head_item"
-  },
+  "carcass": "butchercraft:rabbit_brown_head_item",
   "jei": [
-    {
-      "item": "butchercraft:brown_bunny_ears"
-    },
-    {
-      "item": "butchercraft:eyeball"
-    },
-    {
-      "item": "butchercraft:brain"
-    },
-    {
-      "item": "butchercraft:rabbit_skull_head_item"
-    },
-    {
-      "item": "butchercraft:rabbit_scraps"
-    },
-    {
-      "item": "butchercraft:leather_scrap"
-    }
+    "butchercraft:brown_bunny_ears",
+    "butchercraft:eyeball",
+    "butchercraft:brain",
+    "butchercraft:rabbit_skull_head_item",
+    "butchercraft:rabbit_scraps",
+    "butchercraft:leather_scrap"
   ],
   "tools": [
     {
@@ -126,9 +112,7 @@
           "location": "butchercraft:gut_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:gut_knife"
-      },
+      "tool": "butchercraft:gut_knife",
       "uses": 4
     }
   ]

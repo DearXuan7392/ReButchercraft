@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "H": {
-      "item": "butchercraft:pig_head_item"
-    },
-    "L": {
-      "item": "butchercraft:pig_hide"
-    },
-    "S": {
-      "tag": "c:strings"
-    }
+    "H": "butchercraft:pig_head_item",
+    "L": "butchercraft:pig_hide",
+    "S": "#c:strings"
   },
   "pattern": [
     " H ",

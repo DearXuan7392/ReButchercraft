@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "butchercraft:salt_rabbit_carcass"
-    },
-    {
-      "item": "minecraft:hay_block"
-    }
+    "butchercraft:salt_rabbit_carcass",
+    "minecraft:hay_block"
   ],
   "result": {
     "count": 1,

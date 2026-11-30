@@ -3,9 +3,7 @@
   "category": "misc",
   "cookingtime": 200,
   "experience": 0.35,
-  "ingredient": {
-    "item": "butchercraft:sinew"
-  },
+  "ingredient": "butchercraft:sinew",
   "result": {
     "count": 1,
     "id": "butchercraft:gelatin"

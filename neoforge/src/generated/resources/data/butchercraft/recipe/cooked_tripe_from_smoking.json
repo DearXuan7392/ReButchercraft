@@ -3,9 +3,7 @@
   "category": "food",
   "cookingtime": 100,
   "experience": 0.35,
-  "ingredient": {
-    "item": "butchercraft:tripe"
-  },
+  "ingredient": "butchercraft:tripe",
   "result": {
     "count": 1,
     "id": "butchercraft:cooked_tripe"

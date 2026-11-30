@@ -12,8 +12,8 @@ import mezz.jei.api.gui.ingredient.IRecipeSlotsView;
 import mezz.jei.api.helpers.IGuiHelper;
 import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.RecipeIngredientRole;
-import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.recipe.category.IRecipeCategory;
+import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -21,7 +21,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 
 public class ButcherBlockRecipeCategory implements IRecipeCategory<ButcherBlockRecipe> {
-	public static final RecipeType<ButcherBlockRecipe> TYPE = RecipeType.create(Butchercraft.MOD_ID, "butcher_block",
+	public static final IRecipeType<ButcherBlockRecipe> TYPE = IRecipeType.create(Butchercraft.MOD_ID, "butcher_block",
 			ButcherBlockRecipe.class);
 	private final Component localizedName;
 	private final IDrawable icon;
@@ -33,7 +33,7 @@ public class ButcherBlockRecipeCategory implements IRecipeCategory<ButcherBlockR
 	}
 
 	@Override
-	public RecipeType<ButcherBlockRecipe> getRecipeType() {
+	public IRecipeType<ButcherBlockRecipe> getRecipeType() {
 		return TYPE;
 	}
 
@@ -71,7 +71,7 @@ public class ButcherBlockRecipeCategory implements IRecipeCategory<ButcherBlockR
 				.add(recipe.carcass());
 
 		for (AnimatedRecipeItemUse a : recipe.tools()) {
-			builder.addSlot(RecipeIngredientRole.INPUT, 1 + placementW, 1 + placementH).addIngredients(a.tool());
+			builder.addSlot(RecipeIngredientRole.INPUT, 1 + placementW, 1 + placementH).add(a.tool());
 
 			placementW += width;
 			c++;
@@ -87,7 +87,7 @@ public class ButcherBlockRecipeCategory implements IRecipeCategory<ButcherBlockR
 		placementH = 0;
 
 		for (Ingredient i : recipe.jei()) {
-			builder.addSlot(RecipeIngredientRole.OUTPUT, 1 + placementW, 73 + placementH+18).addIngredients(i);
+			builder.addSlot(RecipeIngredientRole.OUTPUT, 1 + placementW, 73 + placementH+18).add(i);
 			placementW += width;
 			c++;
 			if (c > 7) {

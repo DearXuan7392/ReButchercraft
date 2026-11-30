@@ -5,6 +5,8 @@ import java.util.List;
 import com.lance5057.butchercraft.ButchercraftRecipeSerializers;
 import com.lance5057.butchercraft.ButchercraftRecipes;
 
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.PlacementInfo;
@@ -15,15 +17,20 @@ import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.Level;
 
 // 26.1: Recipe 接口适配 (assemble 单参, placementInfo, recipeBookCategory)
+// result 以 id/count 存储: 配方 JSON 在物品组件绑定前解析, ItemStack 构造延迟到运行时 (见 result())
 public record GrinderRecipe(
 		String group,
 		Ingredient ingredient,
 		int count,
 		Ingredient attachment,
-		ItemStack result,
+		ResultSpec resultSpec,
 		int grinds
 ) implements Recipe<GrinderContainer> {
 	public static final RecipeBookCategory CATEGORY = new RecipeBookCategory();
+
+	public ItemStack result() {
+		return new ItemStack(BuiltInRegistries.ITEM.getValue(resultSpec.id()), resultSpec.count());
+	}
 
 	@Override
 	public boolean matches(GrinderContainer pContainer, Level pLevel) {
@@ -42,7 +49,7 @@ public record GrinderRecipe(
 
 	@Override
 	public ItemStack assemble(GrinderContainer pContainer) {
-		return this.result.copy();
+		return this.result();
 	}
 
 	@Override

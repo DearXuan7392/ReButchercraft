@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:cooked_goat_roast"
-  },
+  "carcass": "butchercraft:cooked_goat_roast",
   "jei": [
-    {
-      "item": "butchercraft:cooked_goat_chop"
-    }
+    "butchercraft:cooked_goat_chop"
   ],
   "tools": [
     {
@@ -107,9 +103,7 @@
           "location": "butchercraft:butcher_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:butcher_knife"
-      },
+      "tool": "butchercraft:butcher_knife",
       "uses": 4
     }
   ]

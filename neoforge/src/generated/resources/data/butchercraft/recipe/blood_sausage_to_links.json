@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:grinder",
-  "attachment": {
-    "item": "butchercraft:extruder_tip"
-  },
+  "attachment": "butchercraft:extruder_tip",
   "grinds": 16,
-  "ingredient": {
-    "item": "butchercraft:blood_sausage_mix"
-  },
+  "ingredient": "butchercraft:blood_sausage_mix",
   "ingredientCount": 8,
   "result": {
     "count": 1,

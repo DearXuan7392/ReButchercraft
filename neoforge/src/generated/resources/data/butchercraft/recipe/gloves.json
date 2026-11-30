@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "B": {
-      "item": "minecraft:leather"
-    },
-    "F": {
-      "item": "butchercraft:lard"
-    },
-    "W": {
-      "item": "minecraft:light_blue_wool"
-    }
+    "B": "minecraft:leather",
+    "F": "butchercraft:lard",
+    "W": "minecraft:light_blue_wool"
   },
   "pattern": [
     "W W",

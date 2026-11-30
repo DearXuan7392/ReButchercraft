@@ -3,85 +3,49 @@
   "category": "misc",
   "ingredients": [
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:beef/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_beef"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:beef/cooked",
+      "subtracted": "butchercraft:cooked_ground_beef"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:beef/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_beef"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:beef/cooked",
+      "subtracted": "butchercraft:cooked_ground_beef"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:beef/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_beef"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:beef/cooked",
+      "subtracted": "butchercraft:cooked_ground_beef"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:beef/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_beef"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:beef/cooked",
+      "subtracted": "butchercraft:cooked_ground_beef"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:beef/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_beef"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:beef/cooked",
+      "subtracted": "butchercraft:cooked_ground_beef"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:beef/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_beef"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:beef/cooked",
+      "subtracted": "butchercraft:cooked_ground_beef"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:beef/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_beef"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:beef/cooked",
+      "subtracted": "butchercraft:cooked_ground_beef"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:beef/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_beef"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:beef/cooked",
+      "subtracted": "butchercraft:cooked_ground_beef"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:beef/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_beef"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:beef/cooked",
+      "subtracted": "butchercraft:cooked_ground_beef"
     }
   ],
   "result": {

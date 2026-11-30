@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "S": {
-      "item": "minecraft:stick"
-    },
-    "W": {
-      "tag": "minecraft:wooden_slabs"
-    }
+    "S": "minecraft:stick",
+    "W": "#minecraft:wooden_slabs"
   },
   "pattern": [
     "WWW",

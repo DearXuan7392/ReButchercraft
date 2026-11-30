@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "butchercraft:barn_wood_block_item"
-    },
-    {
-      "item": "minecraft:bone_meal"
-    }
+    "butchercraft:barn_wood_block_item",
+    "minecraft:bone_meal"
   ],
   "result": {
     "count": 1,

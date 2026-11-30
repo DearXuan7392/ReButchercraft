@@ -3,85 +3,49 @@
   "category": "misc",
   "ingredients": [
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:goat/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_goat"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:goat/raw",
+      "subtracted": "butchercraft:ground_goat"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:goat/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_goat"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:goat/raw",
+      "subtracted": "butchercraft:ground_goat"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:goat/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_goat"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:goat/raw",
+      "subtracted": "butchercraft:ground_goat"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:goat/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_goat"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:goat/raw",
+      "subtracted": "butchercraft:ground_goat"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:goat/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_goat"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:goat/raw",
+      "subtracted": "butchercraft:ground_goat"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:goat/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_goat"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:goat/raw",
+      "subtracted": "butchercraft:ground_goat"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:goat/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_goat"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:goat/raw",
+      "subtracted": "butchercraft:ground_goat"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:goat/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_goat"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:goat/raw",
+      "subtracted": "butchercraft:ground_goat"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:goat/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_goat"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:goat/raw",
+      "subtracted": "butchercraft:ground_goat"
     }
   ],
   "result": {

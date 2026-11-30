@@ -28,7 +28,8 @@ public class ButchercraftFluids {
 	// 血液流体方块: 惰性解析流体, 血液流体在 FLUID 注册表先于 BLOCK 注册完成
 	public static final RegistrySupplier<LiquidBlock> BLOOD_FLUID_BLOCK = ButchercraftBlocks.BLOCKS
 			.register("blood_fluid_block", regKey -> new BloodLiquidBlock(
-					BlockBehaviour.Properties.ofFullCopy(Blocks.WATER).noCollision().strength(100.0F).noLootTable()));
+					BlockBehaviour.Properties.ofFullCopy(Blocks.WATER).noCollision().strength(100.0F).noLootTable()
+							.setId(regKey)));
 
 	public static final RegistrySupplier<Item> BLOOD_FLUID_BUCKET = ButchercraftItems.ITEMS
 			.register("blood_fluid_bucket",

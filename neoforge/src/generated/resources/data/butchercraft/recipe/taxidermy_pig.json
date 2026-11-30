@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "butchercraft:pig_carcass"
-    },
-    {
-      "item": "minecraft:hay_block"
-    }
+    "butchercraft:pig_carcass",
+    "minecraft:hay_block"
   ],
   "result": {
     "count": 1,

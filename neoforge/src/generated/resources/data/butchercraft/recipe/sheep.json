@@ -1,69 +1,27 @@
 {
   "type": "butchercraft:meat_hook",
-  "carcass": {
-    "item": "butchercraft:sheep_carcass"
-  },
+  "carcass": "butchercraft:sheep_carcass",
   "jei": [
-    {
-      "item": "butchercraft:blood_fluid_bucket"
-    },
-    {
-      "item": "butchercraft:sheep_head_item"
-    },
-    {
-      "item": "butchercraft:sheep_hide"
-    },
-    {
-      "item": "butchercraft:leather_scrap"
-    },
-    {
-      "item": "butchercraft:fat"
-    },
-    {
-      "item": "butchercraft:sinew"
-    },
-    {
-      "item": "butchercraft:heart"
-    },
-    {
-      "item": "butchercraft:kidney"
-    },
-    {
-      "item": "butchercraft:liver"
-    },
-    {
-      "item": "butchercraft:stomach"
-    },
-    {
-      "item": "butchercraft:lung"
-    },
-    {
-      "item": "butchercraft:tripe"
-    },
-    {
-      "item": "butchercraft:lamb_stewmeat"
-    },
-    {
-      "item": "minecraft:bone"
-    },
-    {
-      "item": "butchercraft:lamb_scraps"
-    },
-    {
-      "item": "butchercraft:lamb_ribs"
-    },
-    {
-      "item": "butchercraft:lamb_roast"
-    },
-    {
-      "item": "butchercraft:cubed_lamb"
-    },
-    {
-      "item": "minecraft:mutton"
-    },
-    {
-      "item": "butchercraft:hoof"
-    }
+    "butchercraft:blood_fluid_bucket",
+    "butchercraft:sheep_head_item",
+    "butchercraft:sheep_hide",
+    "butchercraft:leather_scrap",
+    "butchercraft:fat",
+    "butchercraft:sinew",
+    "butchercraft:heart",
+    "butchercraft:kidney",
+    "butchercraft:liver",
+    "butchercraft:stomach",
+    "butchercraft:lung",
+    "butchercraft:tripe",
+    "butchercraft:lamb_stewmeat",
+    "minecraft:bone",
+    "butchercraft:lamb_scraps",
+    "butchercraft:lamb_ribs",
+    "butchercraft:lamb_roast",
+    "butchercraft:cubed_lamb",
+    "minecraft:mutton",
+    "butchercraft:hoof"
   ],
   "tools": [
     {
@@ -168,9 +126,7 @@
           "location": "minecraft:bucket"
         }
       ],
-      "tool": {
-        "item": "minecraft:bucket"
-      },
+      "tool": "minecraft:bucket",
       "uses": 1
     },
     {
@@ -275,9 +231,7 @@
           "location": "butchercraft:skinning_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:skinning_knife"
-      },
+      "tool": "butchercraft:skinning_knife",
       "uses": 12
     },
     {
@@ -382,9 +336,7 @@
           "location": "butchercraft:bone_saw"
         }
       ],
-      "tool": {
-        "item": "butchercraft:bone_saw"
-      },
+      "tool": "butchercraft:bone_saw",
       "uses": 12
     },
     {
@@ -489,9 +441,7 @@
           "location": "butchercraft:gut_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:gut_knife"
-      },
+      "tool": "butchercraft:gut_knife",
       "uses": 12
     },
     {
@@ -596,9 +546,7 @@
           "location": "butchercraft:butcher_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:butcher_knife"
-      },
+      "tool": "butchercraft:butcher_knife",
       "uses": 12
     }
   ]

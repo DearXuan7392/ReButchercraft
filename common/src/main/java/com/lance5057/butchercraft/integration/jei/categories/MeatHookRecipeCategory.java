@@ -12,8 +12,8 @@ import mezz.jei.api.gui.ingredient.IRecipeSlotsView;
 import mezz.jei.api.helpers.IGuiHelper;
 import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.RecipeIngredientRole;
-import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.recipe.category.IRecipeCategory;
+import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -21,7 +21,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 
 public class MeatHookRecipeCategory implements IRecipeCategory<HookRecipe> {
-	public static final RecipeType<HookRecipe> TYPE = RecipeType.create(Butchercraft.MOD_ID, "hook", HookRecipe.class);
+	public static final IRecipeType<HookRecipe> TYPE = IRecipeType.create(Butchercraft.MOD_ID, "hook", HookRecipe.class);
 	private final Component localizedName;
 	private final IDrawable icon;
 
@@ -32,7 +32,7 @@ public class MeatHookRecipeCategory implements IRecipeCategory<HookRecipe> {
 	}
 
 	@Override
-	public RecipeType<HookRecipe> getRecipeType() {
+	public IRecipeType<HookRecipe> getRecipeType() {
 		return TYPE;
 	}
 
@@ -71,7 +71,7 @@ public class MeatHookRecipeCategory implements IRecipeCategory<HookRecipe> {
 				.add(recipe.carcass());
 
 		for (AnimatedRecipeItemUse a : recipe.tools()) {
-			builder.addSlot(RecipeIngredientRole.INPUT, 1 + placementW, 1 + placementH).addIngredients(a.tool());
+			builder.addSlot(RecipeIngredientRole.INPUT, 1 + placementW, 1 + placementH).add(a.tool());
 
 			placementW += width;
 		}
@@ -81,7 +81,7 @@ public class MeatHookRecipeCategory implements IRecipeCategory<HookRecipe> {
 		placementH = 0;
 		
 		for (Ingredient i : recipe.jei()) { 
-			builder.addSlot(RecipeIngredientRole.OUTPUT, 1 + placementW, 73 + placementH+18).addIngredients(i);
+			builder.addSlot(RecipeIngredientRole.OUTPUT, 1 + placementW, 73 + placementH+18).add(i);
 			placementW += width;
 			c++;
 			if (c > 7) {

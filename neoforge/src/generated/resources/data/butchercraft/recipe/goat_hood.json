@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "H": {
-      "item": "butchercraft:goat_head_item"
-    },
-    "L": {
-      "item": "butchercraft:goat_hide"
-    },
-    "S": {
-      "tag": "c:strings"
-    }
+    "H": "butchercraft:goat_head_item",
+    "L": "butchercraft:goat_hide",
+    "S": "#c:strings"
   },
   "pattern": [
     " H ",

@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "H": {
-      "item": "butchercraft:sheep_head_item"
-    },
-    "L": {
-      "item": "butchercraft:sheep_hide"
-    },
-    "S": {
-      "tag": "c:strings"
-    }
+    "H": "butchercraft:sheep_head_item",
+    "L": "butchercraft:sheep_hide",
+    "S": "#c:strings"
   },
   "pattern": [
     " H ",

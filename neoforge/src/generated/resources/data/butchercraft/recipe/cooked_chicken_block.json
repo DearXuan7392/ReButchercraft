@@ -3,85 +3,49 @@
   "category": "misc",
   "ingredients": [
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:chicken/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_chicken"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:chicken/cooked",
+      "subtracted": "butchercraft:cooked_ground_chicken"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:chicken/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_chicken"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:chicken/cooked",
+      "subtracted": "butchercraft:cooked_ground_chicken"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:chicken/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_chicken"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:chicken/cooked",
+      "subtracted": "butchercraft:cooked_ground_chicken"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:chicken/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_chicken"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:chicken/cooked",
+      "subtracted": "butchercraft:cooked_ground_chicken"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:chicken/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_chicken"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:chicken/cooked",
+      "subtracted": "butchercraft:cooked_ground_chicken"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:chicken/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_chicken"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:chicken/cooked",
+      "subtracted": "butchercraft:cooked_ground_chicken"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:chicken/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_chicken"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:chicken/cooked",
+      "subtracted": "butchercraft:cooked_ground_chicken"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:chicken/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_chicken"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:chicken/cooked",
+      "subtracted": "butchercraft:cooked_ground_chicken"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:chicken/cooked"
-      },
-      "subtracted": {
-        "item": "butchercraft:cooked_ground_chicken"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:chicken/cooked",
+      "subtracted": "butchercraft:cooked_ground_chicken"
     }
   ],
   "result": {

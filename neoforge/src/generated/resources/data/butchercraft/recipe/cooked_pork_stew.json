@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:cooked_cubed_pork"
-  },
+  "carcass": "butchercraft:cooked_cubed_pork",
   "jei": [
-    {
-      "item": "butchercraft:cooked_pork_stewmeat"
-    }
+    "butchercraft:cooked_pork_stewmeat"
   ],
   "tools": [
     {
@@ -107,9 +103,7 @@
           "location": "butchercraft:butcher_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:butcher_knife"
-      },
+      "tool": "butchercraft:butcher_knife",
       "uses": 4
     }
   ]

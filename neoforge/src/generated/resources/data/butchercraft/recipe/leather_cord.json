@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "butchercraft:leather_scrap"
-    },
-    {
-      "item": "butchercraft:leather_scrap"
-    },
-    {
-      "item": "butchercraft:leather_scrap"
-    }
+    "butchercraft:leather_scrap",
+    "butchercraft:leather_scrap",
+    "butchercraft:leather_scrap"
   ],
   "result": {
     "count": 3,

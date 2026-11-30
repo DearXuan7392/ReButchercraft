@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:beef_roast"
-  },
+  "carcass": "butchercraft:beef_roast",
   "jei": [
-    {
-      "item": "minecraft:beef"
-    }
+    "minecraft:beef"
   ],
   "tools": [
     {
@@ -118,9 +114,7 @@
           "location": "butchercraft:butcher_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:butcher_knife"
-      },
+      "tool": "butchercraft:butcher_knife",
       "uses": 4
     }
   ]

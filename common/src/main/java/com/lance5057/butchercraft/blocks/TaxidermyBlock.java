@@ -17,11 +17,11 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class TaxidermyBlock extends HorizontalDirectionalBlock {
-	public static final MapCodec<TaxidermyBlock> CODEC = simpleCodec(properties -> new TaxidermyBlock());
+	public static final MapCodec<TaxidermyBlock> CODEC = simpleCodec(TaxidermyBlock::new);
 	protected static final VoxelShape SHAPE = Block.box(0.0D, 0.0D, 0.0D, 16.0D, 4.0D, 16.0D);
 
-	public TaxidermyBlock() {
-		super(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion());
+	public TaxidermyBlock(BlockBehaviour.Properties properties) {
+		super(properties);
 	}
 
 	@Override

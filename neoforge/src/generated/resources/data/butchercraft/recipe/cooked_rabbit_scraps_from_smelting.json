@@ -3,9 +3,7 @@
   "category": "food",
   "cookingtime": 200,
   "experience": 0.35,
-  "ingredient": {
-    "item": "butchercraft:rabbit_scraps"
-  },
+  "ingredient": "butchercraft:rabbit_scraps",
   "result": {
     "count": 1,
     "id": "butchercraft:cooked_rabbit_scraps"

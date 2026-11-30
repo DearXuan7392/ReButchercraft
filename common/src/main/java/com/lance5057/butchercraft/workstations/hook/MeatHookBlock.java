@@ -39,8 +39,8 @@ public class MeatHookBlock extends Block implements EntityBlock, SimpleWaterlogg
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 	public static final IntegerProperty DUMMY = IntegerProperty.create("dummy", 0, 2);
 
-	public MeatHookBlock() {
-		super(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(3, 4).noOcclusion());
+	public MeatHookBlock(BlockBehaviour.Properties properties) {
+		super(properties);
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(DUMMY, 0));
 	}
 

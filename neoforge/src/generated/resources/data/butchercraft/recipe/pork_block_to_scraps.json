@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "butchercraft:pork_block_item"
-    }
+    "butchercraft:pork_block_item"
   ],
   "result": {
     "count": 9,

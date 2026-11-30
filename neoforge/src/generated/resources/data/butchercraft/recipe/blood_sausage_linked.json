@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:blood_sausage_linked"
-  },
+  "carcass": "butchercraft:blood_sausage_linked",
   "jei": [
-    {
-      "item": "butchercraft:blood_sausage"
-    }
+    "butchercraft:blood_sausage"
   ],
   "tools": [
     {
@@ -118,9 +114,7 @@
           "location": "butchercraft:butcher_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:butcher_knife"
-      },
+      "tool": "butchercraft:butcher_knife",
       "uses": 8
     }
   ]

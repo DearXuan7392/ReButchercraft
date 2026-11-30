@@ -2,33 +2,15 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "tag": "c:ground_meat/raw"
-    },
-    {
-      "tag": "c:ground_meat/raw"
-    },
-    {
-      "tag": "c:ground_meat/raw"
-    },
-    {
-      "tag": "c:ground_meat/raw"
-    },
-    {
-      "tag": "c:ground_meat/raw"
-    },
-    {
-      "tag": "c:ground_meat/raw"
-    },
-    {
-      "item": "butchercraft:fat"
-    },
-    {
-      "item": "minecraft:wheat_seeds"
-    },
-    {
-      "item": "butchercraft:blood_fluid_bottle"
-    }
+    "#c:ground_meat/raw",
+    "#c:ground_meat/raw",
+    "#c:ground_meat/raw",
+    "#c:ground_meat/raw",
+    "#c:ground_meat/raw",
+    "#c:ground_meat/raw",
+    "butchercraft:fat",
+    "minecraft:wheat_seeds",
+    "butchercraft:blood_fluid_bottle"
   ],
   "result": {
     "count": 8,

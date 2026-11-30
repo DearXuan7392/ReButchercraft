@@ -2,27 +2,13 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "tag": "c:gelatin"
-    },
-    {
-      "tag": "c:gelatin"
-    },
-    {
-      "tag": "c:gelatin"
-    },
-    {
-      "tag": "c:gelatin"
-    },
-    {
-      "tag": "c:gelatin"
-    },
-    {
-      "tag": "c:gelatin"
-    },
-    {
-      "item": "minecraft:water_bucket"
-    }
+    "#c:gelatin",
+    "#c:gelatin",
+    "#c:gelatin",
+    "#c:gelatin",
+    "#c:gelatin",
+    "#c:gelatin",
+    "minecraft:water_bucket"
   ],
   "result": {
     "count": 6,

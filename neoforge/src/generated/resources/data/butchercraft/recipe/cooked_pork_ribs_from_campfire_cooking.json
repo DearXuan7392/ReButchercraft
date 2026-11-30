@@ -3,9 +3,7 @@
   "category": "food",
   "cookingtime": 600,
   "experience": 0.35,
-  "ingredient": {
-    "item": "butchercraft:pork_ribs"
-  },
+  "ingredient": "butchercraft:pork_ribs",
   "result": {
     "count": 1,
     "id": "butchercraft:cooked_pork_ribs"

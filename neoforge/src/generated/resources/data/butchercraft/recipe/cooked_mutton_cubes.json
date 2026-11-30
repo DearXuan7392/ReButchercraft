@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "minecraft:cooked_mutton"
-  },
+  "carcass": "minecraft:cooked_mutton",
   "jei": [
-    {
-      "item": "butchercraft:cooked_cubed_lamb"
-    }
+    "butchercraft:cooked_cubed_lamb"
   ],
   "tools": [
     {
@@ -107,9 +103,7 @@
           "location": "butchercraft:butcher_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:butcher_knife"
-      },
+      "tool": "butchercraft:butcher_knife",
       "uses": 4
     }
   ]

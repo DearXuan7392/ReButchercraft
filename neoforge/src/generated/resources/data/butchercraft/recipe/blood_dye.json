@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "butchercraft:blood_fluid_bottle"
-    }
+    "butchercraft:blood_fluid_bottle"
   ],
   "result": {
     "count": 2,

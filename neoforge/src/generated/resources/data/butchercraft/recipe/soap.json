@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "equipment",
   "ingredients": [
-    {
-      "item": "butchercraft:lard"
-    },
-    {
-      "item": "minecraft:bone_meal"
-    },
-    {
-      "tag": "minecraft:flowers"
-    }
+    "butchercraft:lard",
+    "minecraft:bone_meal",
+    "#minecraft:flowers"
   ],
   "result": {
     "count": 1,

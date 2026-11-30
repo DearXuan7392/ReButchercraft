@@ -2,33 +2,15 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "butchercraft:sausage"
-    },
-    {
-      "item": "butchercraft:sausage"
-    },
-    {
-      "item": "butchercraft:sausage"
-    },
-    {
-      "item": "butchercraft:sausage"
-    },
-    {
-      "item": "butchercraft:sausage"
-    },
-    {
-      "item": "butchercraft:sausage"
-    },
-    {
-      "item": "butchercraft:sausage"
-    },
-    {
-      "item": "butchercraft:sausage"
-    },
-    {
-      "item": "butchercraft:sausage"
-    }
+    "butchercraft:sausage",
+    "butchercraft:sausage",
+    "butchercraft:sausage",
+    "butchercraft:sausage",
+    "butchercraft:sausage",
+    "butchercraft:sausage",
+    "butchercraft:sausage",
+    "butchercraft:sausage",
+    "butchercraft:sausage"
   ],
   "result": {
     "count": 1,

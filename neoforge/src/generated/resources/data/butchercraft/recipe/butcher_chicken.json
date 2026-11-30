@@ -1,48 +1,20 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:chicken_carcass"
-  },
+  "carcass": "butchercraft:chicken_carcass",
   "jei": [
-    {
-      "item": "butchercraft:blood_fluid_bottle"
-    },
-    {
-      "item": "butchercraft:heart"
-    },
-    {
-      "item": "butchercraft:kidney"
-    },
-    {
-      "item": "butchercraft:liver"
-    },
-    {
-      "item": "butchercraft:stomach"
-    },
-    {
-      "item": "butchercraft:lung"
-    },
-    {
-      "item": "butchercraft:tripe"
-    },
-    {
-      "item": "butchercraft:sinew"
-    },
-    {
-      "item": "butchercraft:fat"
-    },
-    {
-      "item": "minecraft:chicken"
-    },
-    {
-      "item": "minecraft:feather"
-    },
-    {
-      "item": "butchercraft:chicken_head_item"
-    },
-    {
-      "item": "butchercraft:chicken_foot"
-    }
+    "butchercraft:blood_fluid_bottle",
+    "butchercraft:heart",
+    "butchercraft:kidney",
+    "butchercraft:liver",
+    "butchercraft:stomach",
+    "butchercraft:lung",
+    "butchercraft:tripe",
+    "butchercraft:sinew",
+    "butchercraft:fat",
+    "minecraft:chicken",
+    "minecraft:feather",
+    "butchercraft:chicken_head_item",
+    "butchercraft:chicken_foot"
   ],
   "tools": [
     {
@@ -147,9 +119,7 @@
           "location": "minecraft:glass_bottle"
         }
       ],
-      "tool": {
-        "item": "minecraft:glass_bottle"
-      },
+      "tool": "minecraft:glass_bottle",
       "uses": 1
     },
     {
@@ -254,9 +224,7 @@
           "location": "minecraft:glass_bottle"
         }
       ],
-      "tool": {
-        "item": "minecraft:glass_bottle"
-      },
+      "tool": "minecraft:glass_bottle",
       "uses": 1
     },
     {
@@ -361,9 +329,7 @@
           "location": "minecraft:shears"
         }
       ],
-      "tool": {
-        "tag": "c:tools/shear"
-      },
+      "tool": "#c:tools/shear",
       "uses": 1
     },
     {
@@ -468,9 +434,7 @@
           "location": "minecraft:shears"
         }
       ],
-      "tool": {
-        "tag": "c:tools/shear"
-      },
+      "tool": "#c:tools/shear",
       "uses": 1
     },
     {
@@ -575,9 +539,7 @@
           "location": "minecraft:shears"
         }
       ],
-      "tool": {
-        "tag": "c:tools/shear"
-      },
+      "tool": "#c:tools/shear",
       "uses": 1
     },
     {
@@ -682,9 +644,7 @@
           "location": "minecraft:shears"
         }
       ],
-      "tool": {
-        "tag": "c:tools/shear"
-      },
+      "tool": "#c:tools/shear",
       "uses": 1
     },
     {
@@ -789,9 +749,7 @@
           "location": "minecraft:shears"
         }
       ],
-      "tool": {
-        "tag": "c:tools/shear"
-      },
+      "tool": "#c:tools/shear",
       "uses": 1
     },
     {
@@ -896,9 +854,7 @@
           "location": "minecraft:shears"
         }
       ],
-      "tool": {
-        "tag": "c:tools/shear"
-      },
+      "tool": "#c:tools/shear",
       "uses": 1
     },
     {
@@ -1003,9 +959,7 @@
           "location": "butchercraft:gut_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:gut_knife"
-      },
+      "tool": "butchercraft:gut_knife",
       "uses": 12
     }
   ]

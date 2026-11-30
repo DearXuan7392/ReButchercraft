@@ -1,24 +1,12 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "minecraft:rabbit"
-  },
+  "carcass": "minecraft:rabbit",
   "jei": [
-    {
-      "item": "butchercraft:rabbit_leg"
-    },
-    {
-      "item": "butchercraft:rabbit_saddle"
-    },
-    {
-      "item": "butchercraft:rabbit_thigh"
-    },
-    {
-      "item": "butchercraft:rabbit_scraps"
-    },
-    {
-      "item": "minecraft:bone_meal"
-    }
+    "butchercraft:rabbit_leg",
+    "butchercraft:rabbit_saddle",
+    "butchercraft:rabbit_thigh",
+    "butchercraft:rabbit_scraps",
+    "minecraft:bone_meal"
   ],
   "tools": [
     {
@@ -123,9 +111,7 @@
           "location": "butchercraft:butcher_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:butcher_knife"
-      },
+      "tool": "butchercraft:butcher_knife",
       "uses": 12
     }
   ]

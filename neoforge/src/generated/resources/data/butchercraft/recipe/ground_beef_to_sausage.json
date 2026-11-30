@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:grinder",
-  "attachment": {
-    "item": "butchercraft:extruder_tip"
-  },
+  "attachment": "butchercraft:extruder_tip",
   "grinds": 16,
-  "ingredient": {
-    "tag": "c:ground_meat/raw"
-  },
+  "ingredient": "#c:ground_meat/raw",
   "ingredientCount": 8,
   "result": {
     "count": 1,

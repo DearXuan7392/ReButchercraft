@@ -1,21 +1,11 @@
 {
   "type": "butchercraft:meat_hook",
-  "carcass": {
-    "item": "butchercraft:pig_hide"
-  },
+  "carcass": "butchercraft:pig_hide",
   "jei": [
-    {
-      "item": "butchercraft:sinew"
-    },
-    {
-      "item": "butchercraft:fat"
-    },
-    {
-      "item": "butchercraft:leather_scrap"
-    },
-    {
-      "item": "minecraft:leather"
-    }
+    "butchercraft:sinew",
+    "butchercraft:fat",
+    "butchercraft:leather_scrap",
+    "minecraft:leather"
   ],
   "tools": [
     {
@@ -111,9 +101,7 @@
           "location": "butchercraft:skinning_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:skinning_knife"
-      },
+      "tool": "butchercraft:skinning_knife",
       "uses": 6
     },
     {
@@ -219,9 +207,7 @@
           "location": "minecraft:shears"
         }
       ],
-      "tool": {
-        "item": "minecraft:shears"
-      },
+      "tool": "minecraft:shears",
       "uses": 6
     }
   ]

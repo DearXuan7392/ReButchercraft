@@ -1,58 +1,52 @@
 {
   "sources": [
     {
-      "type": "directory",
-      "source": "models/meathook",
-      "prefix": "models/meathook/"
+      "type": "single",
+      "resource": "butchercraft:entity/chicken"
     },
     {
       "type": "single",
-      "resource": "models/armor/chicken_mask_layer_1"
+      "resource": "butchercraft:entity/cow"
     },
     {
       "type": "single",
-      "resource": "models/armor/cow_hood_layer_1"
+      "resource": "butchercraft:entity/goat"
     },
     {
       "type": "single",
-      "resource": "models/armor/goat_hood_layer_1"
+      "resource": "butchercraft:entity/pig"
     },
     {
       "type": "single",
-      "resource": "models/armor/pig_hood_layer_1"
+      "resource": "butchercraft:entity/rabbit"
     },
     {
       "type": "single",
-      "resource": "models/armor/sheep_hood_layer_1_overlay"
+      "resource": "butchercraft:entity/sheep"
     },
     {
       "type": "single",
-      "resource": "models/armor/sheep_hood_layer_2"
+      "resource": "minecraft:entity/rabbit/rabbit_black"
     },
     {
       "type": "single",
-      "resource": "entity/chicken"
+      "resource": "minecraft:entity/rabbit/rabbit_brown"
     },
     {
       "type": "single",
-      "resource": "entity/cow/cow"
+      "resource": "minecraft:entity/rabbit/rabbit_gold"
     },
     {
       "type": "single",
-      "resource": "entity/goat/goat"
+      "resource": "minecraft:entity/rabbit/rabbit_salt"
     },
     {
       "type": "single",
-      "resource": "entity/pig/pig"
-    },
-    {
-      "type": "directory",
-      "source": "entity/rabbit",
-      "prefix": "entity/rabbit/"
+      "resource": "minecraft:entity/rabbit/rabbit_white"
     },
     {
       "type": "single",
-      "resource": "entity/sheep/sheep_fur"
+      "resource": "minecraft:entity/rabbit/rabbit_white_splotched"
     }
   ]
 }

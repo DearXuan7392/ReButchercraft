@@ -2,21 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "B": {
-      "tag": "minecraft:buttons"
-    },
-    "C": {
-      "item": "minecraft:iron_ingot"
-    },
-    "H": {
-      "item": "minecraft:hopper"
-    },
-    "P": {
-      "item": "minecraft:piston"
-    },
-    "S": {
-      "item": "minecraft:iron_sword"
-    }
+    "B": "#minecraft:buttons",
+    "C": "minecraft:iron_ingot",
+    "H": "minecraft:hopper",
+    "P": "minecraft:piston",
+    "S": "minecraft:iron_sword"
   },
   "pattern": [
     "BH ",

@@ -17,12 +17,16 @@ import com.lance5057.butchercraft.workstations.butcherblock.ButcherBlockRenderer
 import com.lance5057.butchercraft.workstations.grinder.GrinderRenderer;
 import com.lance5057.butchercraft.workstations.hook.MeatHookRenderer;
 
+import net.minecraft.client.color.block.BlockTintSources;
+import net.minecraft.client.renderer.block.FluidModel;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
+import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.resources.Identifier;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.neoforged.neoforge.client.event.RegisterFluidModelsEvent;
 
 // 26.1: registerSkullModel 直接传 LayerLocation + 纹理; 额外模型注册待迁移 (ModelEvent.RegisterStandalone)
 @EventBusSubscriber(value = Dist.CLIENT, modid = Butchercraft.MOD_ID)
@@ -33,6 +37,17 @@ public class ButchercraftClient {
 		BlockEntityRenderers.register(ButchercraftBlockEntities.MEAT_HOOK.get(), MeatHookRenderer::new);
 		BlockEntityRenderers.register(ButchercraftBlockEntities.GRINDER.get(), GrinderRenderer::new);
 		BlockEntityRenderers.register(ButchercraftBlockEntities.BUTCHER_BLOCK.get(), ButcherBlockRenderer::new);
+	}
+
+	@SubscribeEvent
+	public static void registerFluidModels(RegisterFluidModelsEvent event) {
+		// 血液无专属贴图, 复用原版水贴图并以固定血红 tint 染色
+		FluidModel.Unbaked blood = new FluidModel.Unbaked(
+				new Material(Identifier.withDefaultNamespace("block/water_still")),
+				new Material(Identifier.withDefaultNamespace("block/water_flow")),
+				new Material(Identifier.withDefaultNamespace("block/water_overlay")),
+				BlockTintSources.constant(0x8B1E14));
+		event.register(blood, ButchercraftFluids.BLOOD.FLUID::get, ButchercraftFluids.BLOOD.FLUID_FLOWING::get);
 	}
 
 	@SubscribeEvent

@@ -3,85 +3,49 @@
   "category": "misc",
   "ingredients": [
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/raw",
+      "subtracted": "butchercraft:ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/raw",
+      "subtracted": "butchercraft:ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/raw",
+      "subtracted": "butchercraft:ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/raw",
+      "subtracted": "butchercraft:ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/raw",
+      "subtracted": "butchercraft:ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/raw",
+      "subtracted": "butchercraft:ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/raw",
+      "subtracted": "butchercraft:ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/raw",
+      "subtracted": "butchercraft:ground_lamb"
     },
     {
-      "type": "neoforge:difference",
-      "base": {
-        "tag": "c:mutton/raw"
-      },
-      "subtracted": {
-        "item": "butchercraft:ground_lamb"
-      }
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:mutton/raw",
+      "subtracted": "butchercraft:ground_lamb"
     }
   ],
   "result": {

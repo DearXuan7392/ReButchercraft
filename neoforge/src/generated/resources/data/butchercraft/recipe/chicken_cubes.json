@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:chicken_breast"
-  },
+  "carcass": "butchercraft:chicken_breast",
   "jei": [
-    {
-      "item": "butchercraft:cubed_chicken"
-    }
+    "butchercraft:cubed_chicken"
   ],
   "tools": [
     {
@@ -118,9 +114,7 @@
           "location": "butchercraft:butcher_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:butcher_knife"
-      },
+      "tool": "butchercraft:butcher_knife",
       "uses": 4
     }
   ]

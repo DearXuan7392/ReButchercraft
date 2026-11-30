@@ -38,8 +38,8 @@ public class ButcherBlockBlock extends Block implements EntityBlock, SimpleWater
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 	public static final BooleanProperty DUMMY = BooleanProperty.create("dummy");
 
-	public ButcherBlockBlock() {
-		super(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(3, 4).noOcclusion());
+	public ButcherBlockBlock(BlockBehaviour.Properties properties) {
+		super(properties);
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(DUMMY, false));
 	}
 

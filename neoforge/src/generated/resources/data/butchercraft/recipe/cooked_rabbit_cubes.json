@@ -1,12 +1,8 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:cooked_rabbit_saddle"
-  },
+  "carcass": "butchercraft:cooked_rabbit_saddle",
   "jei": [
-    {
-      "item": "butchercraft:cooked_cubed_rabbit"
-    }
+    "butchercraft:cooked_cubed_rabbit"
   ],
   "tools": [
     {
@@ -107,9 +103,7 @@
           "location": "butchercraft:butcher_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:butcher_knife"
-      },
+      "tool": "butchercraft:butcher_knife",
       "uses": 4
     }
   ]

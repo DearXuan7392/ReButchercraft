@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "C": {
-      "item": "minecraft:iron_bars"
-    },
-    "I": {
-      "item": "minecraft:iron_trapdoor"
-    }
+    "C": "minecraft:iron_bars",
+    "I": "minecraft:iron_trapdoor"
   },
   "pattern": [
     "C  ",

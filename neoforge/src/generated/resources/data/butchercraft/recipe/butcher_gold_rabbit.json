@@ -1,48 +1,20 @@
 {
   "type": "butchercraft:butcher_block",
-  "carcass": {
-    "item": "butchercraft:gold_rabbit_carcass"
-  },
+  "carcass": "butchercraft:gold_rabbit_carcass",
   "jei": [
-    {
-      "item": "butchercraft:blood_fluid_bottle"
-    },
-    {
-      "item": "minecraft:rabbit_hide"
-    },
-    {
-      "item": "minecraft:rabbit_foot"
-    },
-    {
-      "item": "butchercraft:kidney"
-    },
-    {
-      "item": "butchercraft:liver"
-    },
-    {
-      "item": "butchercraft:stomach"
-    },
-    {
-      "item": "butchercraft:lung"
-    },
-    {
-      "item": "butchercraft:tripe"
-    },
-    {
-      "item": "butchercraft:sinew"
-    },
-    {
-      "item": "butchercraft:fat"
-    },
-    {
-      "item": "butchercraft:gold_bunny_tail"
-    },
-    {
-      "item": "butchercraft:rabbit_gold_head_item"
-    },
-    {
-      "item": "minecraft:rabbit"
-    }
+    "butchercraft:blood_fluid_bottle",
+    "minecraft:rabbit_hide",
+    "minecraft:rabbit_foot",
+    "butchercraft:kidney",
+    "butchercraft:liver",
+    "butchercraft:stomach",
+    "butchercraft:lung",
+    "butchercraft:tripe",
+    "butchercraft:sinew",
+    "butchercraft:fat",
+    "butchercraft:gold_bunny_tail",
+    "butchercraft:rabbit_gold_head_item",
+    "minecraft:rabbit"
   ],
   "tools": [
     {
@@ -147,9 +119,7 @@
           "location": "minecraft:glass_bottle"
         }
       ],
-      "tool": {
-        "item": "minecraft:glass_bottle"
-      },
+      "tool": "minecraft:glass_bottle",
       "uses": 1
     },
     {
@@ -254,9 +224,7 @@
           "location": "minecraft:glass_bottle"
         }
       ],
-      "tool": {
-        "item": "minecraft:glass_bottle"
-      },
+      "tool": "minecraft:glass_bottle",
       "uses": 1
     },
     {
@@ -361,9 +329,7 @@
           "location": "butchercraft:skinning_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:skinning_knife"
-      },
+      "tool": "butchercraft:skinning_knife",
       "uses": 6
     },
     {
@@ -468,9 +434,7 @@
           "location": "butchercraft:gut_knife"
         }
       ],
-      "tool": {
-        "item": "butchercraft:gut_knife"
-      },
+      "tool": "butchercraft:gut_knife",
       "uses": 6
     }
   ]

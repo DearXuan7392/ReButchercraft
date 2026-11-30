@@ -37,8 +37,8 @@ public class GrinderBlock extends Block implements EntityBlock, SimpleWaterlogge
 	protected static final VoxelShape SHAPEW = Block.box(0.0D, 0.0D, 4.0D, 16.0D, 9.0D, 12.0D);
 	protected static final VoxelShape SHAPEN = Block.box(4.0D, 0.0D, 0.0D, 12.0D, 9.0D, 16.0D);
 
-	public GrinderBlock() {
-		super(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).strength(3, 4).noOcclusion());
+	public GrinderBlock(BlockBehaviour.Properties properties) {
+		super(properties);
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
 	}
 

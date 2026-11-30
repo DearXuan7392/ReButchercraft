@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "butchercraft:goat_skull_head_item"
-    }
+    "butchercraft:goat_skull_head_item"
   ],
   "result": {
     "count": 6,

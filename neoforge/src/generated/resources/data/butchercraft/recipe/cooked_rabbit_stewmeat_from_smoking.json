@@ -3,9 +3,7 @@
   "category": "food",
   "cookingtime": 100,
   "experience": 0.35,
-  "ingredient": {
-    "item": "butchercraft:rabbit_stewmeat"
-  },
+  "ingredient": "butchercraft:rabbit_stewmeat",
   "result": {
     "count": 1,
     "id": "butchercraft:cooked_rabbit_stewmeat"
