@@ -13,6 +13,8 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ItemStack;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 
@@ -22,8 +24,18 @@ public class ButchercraftFabric implements ModInitializer {
 	public void onInitialize() {
 		Butchercraft.touchRegistrars();
 		Butchercraft.init();
+		registerFabricOnlyItems();
 		registerRegistrarEntries();
 		registerTabContents();
+	}
+
+	/**
+	 * Fabric 端专属条目: 血液流体体系依赖 NeoForge 注册 (ButchercraftFluids), 本端未实现流体,
+	 * 注册非流体版血桶, 保证共享数据文件(配方/战利品表/进度)引用的 butchercraft:blood_fluid_bucket 可解析.
+	 */
+	private static void registerFabricOnlyItems() {
+		ButchercraftItems.ITEMS.register("blood_fluid_bucket",
+				regKey -> new Item(new Item.Properties().setId(regKey).craftRemainder(Items.BUCKET).stacksTo(1)));
 	}
 
 	/** 跨平台注册桥: 将 common 收集的全部条目写入原版注册表并绑定 RegistrySupplier. */
