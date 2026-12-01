@@ -18,6 +18,9 @@
     "entrypoints": {
         "main": [
             "com.lance5057.butchercraft.ButchercraftFabric"
+        ],
+        "client": [
+            "com.lance5057.butchercraft.ButchercraftFabricClient"
         ]
     },
     "mixins": [
