@@ -32,29 +32,22 @@ public class PigHoodModel extends HumanoidModel<HumanoidRenderState> {
 		MeshDefinition meshdefinition = HumanoidModel.createMesh(deformation, 0);
 		PartDefinition partdefinition = meshdefinition.getRoot();
 
+		// 26.1 中 copyModelProperties 会复制 vanilla 盔甲模型全 true 的可见性, 非本槽位的部位必须清空盒体
+		partdefinition.addOrReplaceChild("body", CubeListBuilder.create(), PartPose.ZERO);
+		partdefinition.addOrReplaceChild("right_arm", CubeListBuilder.create(), PartPose.ZERO);
+		partdefinition.addOrReplaceChild("left_arm", CubeListBuilder.create(), PartPose.ZERO);
+		partdefinition.addOrReplaceChild("right_leg", CubeListBuilder.create(), PartPose.ZERO);
+		partdefinition.addOrReplaceChild("left_leg", CubeListBuilder.create(), PartPose.ZERO);
+		// 26.1 移植注释: 部位 pose 必须与 vanilla 一致(渲染提交时 resetPose 会重置回 PartPose 声明值, 不再被 copyModelProperties 的位置覆盖兜底)
 		PartDefinition head = partdefinition.addOrReplaceChild("head", CubeListBuilder.create(),
 				PartPose.offset(0.0F, 0.0F, 0.0F));
-		partdefinition.addOrReplaceChild("hat", CubeListBuilder.create(), PartPose.offset(0.0F, 0.0F, 0.0F));
-		PartDefinition body = partdefinition.addOrReplaceChild("body", CubeListBuilder.create(),
-				PartPose.offset(0.0F, 0.0F, 0.0F));
+		// head 替换时 vanilla hat 已转移到 head 下(UV(32,0) 在 64x64 纹理界内, 1.21.1 时同样渲染), 保留
 
 		head.addOrReplaceChild("head",
 				CubeListBuilder.create().texOffs(0, 0)
 						.addBox(-4.0F, -4.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(0.1F)).texOffs(16, 16)
 						.addBox(-2.0F, 0.0F, -5.0F, 4.0F, 3.0F, 1.0F, new CubeDeformation(0.1F)),
 				PartPose.offsetAndRotation(0.0F, -5.0F, 0.0F, -0.0F, 0.0F, 0.0F));
-
-		body.addOrReplaceChild("body_3", CubeListBuilder.create().texOffs(0, 37).addBox(-4.0F, 0.0F, -3.0F, 8.0F, 4.0F,
-				6.0F, new CubeDeformation(0.1F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F));
-
-		body.addOrReplaceChild("body_1", CubeListBuilder.create().texOffs(0, 20).addBox(-10.0F, -1.0F, 0.0F, 20.0F,
-				16.0F, 0.1F, new CubeDeformation(0.0F)),
-				PartPose.offsetAndRotation(0.0F, 0.0F, 3.0F, 0.2618F, 0.0F, 0.0F));
-
-		body.addOrReplaceChild("body_2",
-				CubeListBuilder.create().texOffs(32, 11).addBox(-2.0F, -6.8F, 1.1F, 4.0F, 5.0F, 0F,
-						new CubeDeformation(0.0F)),
-				PartPose.offsetAndRotation(0.0F, 12.4317F, 7.4773F, -2.8798F, 0.0F, 0.0F));
 
 		return meshdefinition;
 	}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "butchercraft:bunny_brown"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "butchercraft:bunny_brown"
+      }
+    ]
+  }
+}
