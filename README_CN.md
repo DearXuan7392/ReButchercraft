@@ -25,42 +25,6 @@ Butchercraft 添加了一套完整的屠宰系统，从宰杀到烹饪拆解整�
 
 面向模组包作者：肉钩/屠宰台的模型动画、屠刀的战利品表等均可通过 JSON 数据包扩展。
 
-## 构建要求
-
-- Java 25
-- Gradle 9.2
-
-## 构建产物
-
-```bash
-./gradlew :fabric:build :neoforge:build
-```
-
-构建输出位于 `target/<版本>+mc<MC版本>/` 目录：
-
-- `ReButchercraft-<版本>+mc26.1.2-fabric.jar`
-- `ReButchercraft-<版本>+mc26.1.2-neoforge.jar`
-
-## 项目结构
-
-```
-├── buildSrc/      # 共享 Gradle 插件 (butchercraft-common / butchercraft-loader)
-├── common/        # 双端共享代码 (仅原版 API + 跨平台桥)
-│   └── src/main/java/com/lance5057/butchercraft/
-│       ├── platform/          # 跨平台注册桥 (Registrar / RegistrySupplier / Services)
-│       └── platform/items/    # 跨平台物品栏 (ModItemStackHandler)
-├── fabric/        # Fabric 专属 (入口, 平台实现, fabric.mod.json)
-├── neoforge/      # NeoForge 专属 (入口, 事件类, FluidType, neoforge.mods.toml)
-└── target/        # 构建输出
-```
-
-## 已知限制 (26.1 迁移)
-
-- datagen 体系 (data 包) 因 26.1 API 大改暂未迁移, 备份于开发历史中
-- JEI 配方列表注册待适配 26.1 RecipeDisplay 同步体系 (配方类别已注册)
-- 独立方块模型 (meathook 动画模型) 渲染待迁移到 ModelEvent.RegisterStandalone
-- Fabric 端 mob 战利品表清除使用反射 (NeoForge 端走 AT)
-
 ## 协议与致谢
 
 本项目与原项目均以 [CC-BY-NC-SA-4.0](./LICENSE.md) 协议开源：

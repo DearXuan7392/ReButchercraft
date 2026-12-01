@@ -30,40 +30,6 @@ Butchercraft adds a complete butchering system that breaks down entire animals f
 
 For modpack makers: the model animations of meathooks/butcher blocks and the butcher knife's loot tables can all be extended via JSON datapacks.
 
-## Building
-
-- Java 25
-- Gradle 9.2 (wrapper included)
-
-```bash
-./gradlew :fabric:build :neoforge:build
-```
-
-Build output goes to `target/<version>+mc<MC version>/`:
-
-- `ReButchercraft-<version>+mc26.1.2-fabric.jar`
-- `ReButchercraft-<version>+mc26.1.2-neoforge.jar`
-
-## Project Structure
-
-```
-├── buildSrc/      # Shared Gradle plugins (butchercraft-common / butchercraft-loader)
-├── common/        # Cross-loader code (vanilla API + platform bridge only)
-│   └── src/main/java/com/lance5057/butchercraft/
-│       ├── platform/          # Cross-platform registry bridge (Registrar / RegistrySupplier / Services)
-│       └── platform/items/    # Cross-platform inventories (ModItemStackHandler)
-├── fabric/        # Fabric-specific (entrypoint, platform impl, fabric.mod.json)
-├── neoforge/      # NeoForge-specific (entrypoint, event classes, FluidType, neoforge.mods.toml)
-└── target/        # Build output
-```
-
-## Known Limitations (26.1 Migration)
-
-- datagen system (data package) not yet migrated due to major 26.1 API changes; backed up in development history
-- JEI recipe list registration pending adaptation to the 26.1 RecipeDisplay sync system (recipe categories registered)
-- Standalone block model rendering (meathook animation model) pending migration to ModelEvent.RegisterStandalone
-- Fabric-side mob loot table clearing uses reflection (NeoForge side goes through an AccessTransformer)
-
 ## License & Credits
 
 This project and the original are both licensed under [CC-BY-NC-SA-4.0](./LICENSE.md):
