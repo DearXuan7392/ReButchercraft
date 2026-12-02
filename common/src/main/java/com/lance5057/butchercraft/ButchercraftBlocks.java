@@ -11,6 +11,7 @@ import com.lance5057.butchercraft.workstations.hook.MeatHookBlock;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -93,14 +94,14 @@ public class ButchercraftBlocks {
 					.ofFullCopy(Blocks.SPONGE).mapColor(MapColor.COLOR_BROWN).sound(SoundType.SLIME_BLOCK).setId(regKey)));
 
 	public static final RegistrySupplier<HideBlock> COW_HIDE_CARPET = BLOCKS.register("cow_hide_carpet", regKey -> new HideBlock(
-					BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).mapColor(MapColor.COLOR_BROWN).setId(regKey)));
-	public static final RegistrySupplier<HideBlock> PIG_HIDE_CARPET = BLOCKS.register("pig_hide_carpet", regKey -> new HideBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).mapColor(MapColor.COLOR_PINK).setId(regKey)));
+					BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.WHITE)).mapColor(MapColor.COLOR_BROWN).setId(regKey)));
+	public static final RegistrySupplier<HideBlock> PIG_HIDE_CARPET = BLOCKS.register("pig_hide_carpet", regKey -> new HideBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.WHITE)).mapColor(MapColor.COLOR_PINK).setId(regKey)));
 	public static final RegistrySupplier<HideBlock> SHEEP_HIDE_CARPET = BLOCKS.register("sheep_hide_carpet", regKey -> new HideBlock(
-					BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).mapColor(MapColor.TERRACOTTA_WHITE).setId(regKey)));
+					BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.WHITE)).mapColor(MapColor.TERRACOTTA_WHITE).setId(regKey)));
 	public static final RegistrySupplier<HideBlock> GOAT_HIDE_CARPET = BLOCKS.register("goat_hide_carpet", regKey -> new HideBlock(
-					BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).mapColor(MapColor.TERRACOTTA_WHITE).setId(regKey)));
+					BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.WHITE)).mapColor(MapColor.TERRACOTTA_WHITE).setId(regKey)));
 
-	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_COW_BLOCK = BLOCKS.register("taxidermy_cow_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_COW_BLOCK = BLOCKS.register("taxidermy_cow_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -109,7 +110,7 @@ public class ButchercraftBlocks {
 					return Block.box(2.0D, 0.0D, 0.0D, 14.0D, 16.0D, 16.0D);
 				}
 			});
-	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_PIG_BLOCK = BLOCKS.register("taxidermy_pig_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_PIG_BLOCK = BLOCKS.register("taxidermy_pig_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -122,7 +123,7 @@ public class ButchercraftBlocks {
 					return Block.box(3.0D, 0.0D, 0.0D, 13.0D, 14.0D, 15.0D);
 				}
 			});
-	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_SHEEP_BLOCK = BLOCKS.register("taxidermy_sheep_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_SHEEP_BLOCK = BLOCKS.register("taxidermy_sheep_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -135,7 +136,7 @@ public class ButchercraftBlocks {
 					return Block.box(3.0D, 0.0D, 0.0D, 13.0D, 16.0D, 15.0D);
 				}
 			});
-	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_GOAT_BLOCK = BLOCKS.register("taxidermy_goat_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_GOAT_BLOCK = BLOCKS.register("taxidermy_goat_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -149,7 +150,7 @@ public class ButchercraftBlocks {
 				}
 			});
 	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_CHICKEN_BLOCK = BLOCKS
-			.register("taxidermy_chicken_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+			.register("taxidermy_chicken_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -164,7 +165,7 @@ public class ButchercraftBlocks {
 			});
 
 	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_BLACK_RABBIT_BLOCK = BLOCKS
-			.register("taxidermy_black_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+			.register("taxidermy_black_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -178,7 +179,7 @@ public class ButchercraftBlocks {
 				}
 			});
 	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_BROWN_RABBIT_BLOCK = BLOCKS
-			.register("taxidermy_brown_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+			.register("taxidermy_brown_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -192,7 +193,7 @@ public class ButchercraftBlocks {
 				}
 			});
 	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_WHITE_RABBIT_BLOCK = BLOCKS
-			.register("taxidermy_white_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+			.register("taxidermy_white_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -206,7 +207,7 @@ public class ButchercraftBlocks {
 				}
 			});
 	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_GOLD_RABBIT_BLOCK = BLOCKS
-			.register("taxidermy_gold_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+			.register("taxidermy_gold_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -220,7 +221,7 @@ public class ButchercraftBlocks {
 				}
 			});
 	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_SPLOTCHED_RABBIT_BLOCK = BLOCKS
-			.register("taxidermy_splotched_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+			.register("taxidermy_splotched_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {
@@ -234,7 +235,7 @@ public class ButchercraftBlocks {
 				}
 			});
 	public static final RegistrySupplier<TaxidermyBlock> TAXIDERMY_SALT_RABBIT_BLOCK = BLOCKS
-			.register("taxidermy_salt_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL).noOcclusion().setId(regKey)) {
+			.register("taxidermy_salt_rabbit_block", regKey -> new TaxidermyBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.pick(DyeColor.BLACK)).noOcclusion().setId(regKey)) {
 				@Override
 				public VoxelShape getShape(BlockState p_152917_, BlockGetter p_152918_, BlockPos p_152919_,
 										   CollisionContext p_152920_) {

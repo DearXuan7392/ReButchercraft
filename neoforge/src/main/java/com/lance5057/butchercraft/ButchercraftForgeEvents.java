@@ -17,6 +17,8 @@ import net.minecraft.world.entity.AgeableMob;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.animal.Animal;
@@ -59,23 +61,23 @@ public class ButchercraftForgeEvents {
 					switch (choice) {
 					case 0:
 						e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.COW_HOOD.get()));
-						spawnArmy(level, e, EntityType.COW);
+						spawnArmy(level, e, EntityTypes.COW);
 						break;
 					case 1:
 						e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.GOAT_HOOD.get()));
-						spawnArmy(level, e, EntityType.GOAT);
+						spawnArmy(level, e, EntityTypes.GOAT);
 						break;
 					case 2:
 						e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.PIG_HOOD.get()));
-						spawnArmy(level, e, EntityType.PIG);
+						spawnArmy(level, e, EntityTypes.PIG);
 						break;
 					case 3:
 						e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.SHEEP_HOOD.get()));
-						spawnArmy(level, e, EntityType.SHEEP);
+						spawnArmy(level, e, EntityTypes.SHEEP);
 						break;
 					case 4:
 						e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.CHICKEN_MASK.get()));
-						spawnArmy(level, e, EntityType.CHICKEN);
+						spawnArmy(level, e, EntityTypes.CHICKEN);
 						break;
 					default: {
 						int rabbit = event.getLevel().getRandom().nextInt(6);
@@ -83,34 +85,34 @@ public class ButchercraftForgeEvents {
 						case 0:
 							e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.BLACK_BUNNY_EARS.get()));
 							e.setItemSlot(EquipmentSlot.LEGS, new ItemStack(ButchercraftItems.BLACK_BUNNY_TAIL.get()));
-							spawnRabbitArmy(level, e, EntityType.RABBIT, Rabbit.Variant.BLACK);
+							spawnRabbitArmy(level, e, EntityTypes.RABBIT, Rabbit.Variant.BLACK);
 							break;
 						case 1:
 							e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.BROWN_BUNNY_EARS.get()));
 							e.setItemSlot(EquipmentSlot.LEGS, new ItemStack(ButchercraftItems.BROWN_BUNNY_TAIL.get()));
-							spawnRabbitArmy(level, e, EntityType.RABBIT, Rabbit.Variant.BROWN);
+							spawnRabbitArmy(level, e, EntityTypes.RABBIT, Rabbit.Variant.BROWN);
 							break;
 						case 2:
 							e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.GOLD_BUNNY_EARS.get()));
 							e.setItemSlot(EquipmentSlot.LEGS, new ItemStack(ButchercraftItems.GOLD_BUNNY_TAIL.get()));
-							spawnRabbitArmy(level, e, EntityType.RABBIT, Rabbit.Variant.GOLD);
+							spawnRabbitArmy(level, e, EntityTypes.RABBIT, Rabbit.Variant.GOLD);
 							break;
 						case 3:
 							e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.SALT_BUNNY_EARS.get()));
 							e.setItemSlot(EquipmentSlot.LEGS, new ItemStack(ButchercraftItems.SALT_BUNNY_TAIL.get()));
-							spawnRabbitArmy(level, e, EntityType.RABBIT, Rabbit.Variant.SALT);
+							spawnRabbitArmy(level, e, EntityTypes.RABBIT, Rabbit.Variant.SALT);
 							break;
 						case 4:
 							e.setItemSlot(EquipmentSlot.HEAD,
 									new ItemStack(ButchercraftItems.SPLOTCHED_BUNNY_EARS.get()));
 							e.setItemSlot(EquipmentSlot.LEGS,
 									new ItemStack(ButchercraftItems.SPLOTCHED_BUNNY_TAIL.get()));
-							spawnRabbitArmy(level, e, EntityType.RABBIT, Rabbit.Variant.WHITE_SPLOTCHED);
+							spawnRabbitArmy(level, e, EntityTypes.RABBIT, Rabbit.Variant.WHITE_SPLOTCHED);
 							break;
 						default:
 							e.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ButchercraftItems.WHITE_BUNNY_EARS.get()));
 							e.setItemSlot(EquipmentSlot.LEGS, new ItemStack(ButchercraftItems.WHITE_BUNNY_TAIL.get()));
-							spawnRabbitArmy(level, e, EntityType.RABBIT, Rabbit.Variant.WHITE);
+							spawnRabbitArmy(level, e, EntityTypes.RABBIT, Rabbit.Variant.WHITE);
 							break;
 						}
 
@@ -210,7 +212,7 @@ public class ButchercraftForgeEvents {
 	}
 
 	@SubscribeEvent
-	public static void cancelInteractions(PlayerInteractEvent.EntityInteractSpecific event) {
+	public static void cancelInteractions(PlayerInteractEvent.EntityInteract event) {
 		if (event.getTarget() instanceof Villager v) {
 			if (event.getEntity().hasEffect(ButchercraftMobEffects.STINKY.asHolder())
 					|| event.getEntity().hasEffect(ButchercraftMobEffects.BLOODY.asHolder())) {
@@ -321,7 +323,7 @@ public class ButchercraftForgeEvents {
 	}
 
 	@SubscribeEvent
-	public static void wolfInteract(PlayerInteractEvent.EntityInteractSpecific event) {
+	public static void wolfInteract(PlayerInteractEvent.EntityInteract event) {
 		if (event.getItemStack().getItem() instanceof WolfFoodSpecialItem item)
 			if (event.getTarget() instanceof Wolf w) {
 				w.addEffect(new MobEffectInstance(item.getEffect(), 1200, 1));

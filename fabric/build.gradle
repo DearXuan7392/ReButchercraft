@@ -3,6 +3,17 @@ plugins {
     id 'net.fabricmc.fabric-loom'
 }
 
+// MC 26.2 引用 Mojang 定制版 LWJGL (lwjgl-freetype 3.4.1-mojang-*), 仅发布在 libraries.minecraft.net;
+// loom 会将 org.lwjgl 组锁定到 Maven Central, 导致该定制版无法解析.
+// 替换为上游普通版: 与 NeoForge 官方工具链 (NFRT) 的处理一致, API 兼容且 Maven Central 可直接解析.
+configurations.all {
+    resolutionStrategy.dependencySubstitution {
+        substitute(module("org.lwjgl:lwjgl-freetype:3.4.1-mojang-2.15.0.3"))
+                .using(module("org.lwjgl:lwjgl-freetype:3.4.1"))
+                .because("Mojang 定制版 LWJGL 与上游 API 兼容, NFRT 同样使用上游普通版")
+    }
+}
+
 // 共享 datagen 产物 (blockstates/items 定义/data) — 与 neoforge 端同源
 sourceSets.main.resources { srcDir file('../neoforge/src/generated/resources') }
 
