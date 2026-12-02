@@ -11,8 +11,6 @@
 
 This is a port of [Butchercraft](https://github.com/Lance5057/Butchercraft) to modern Minecraft versions, adapted for both Fabric and NeoForge.
 
-<font color='red' size=4>This project was completed entirely by **AI**. The author performed only limited testing and did not review the code. Please assess the risks yourself before deciding whether to use it!</font>
-
 | Item | Link |
 |------|------|
 | This project on GitHub | https://github.com/DearXuan7392/ReButchercraft |

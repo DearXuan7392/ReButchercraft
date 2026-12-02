@@ -6,8 +6,6 @@
 
 本项目是 [Butchercraft](https://github.com/Lance5057/Butchercraft) 的**高版本**移植版，已适配 Fabric 与 NeoForge 双加载器。
 
-<font color='red' size=4>本项目完全由 **AI** 完成，作者仅进行了有限测试，并未对代码进行检查，请自行评估风险并决定是否使用！</font>
-
 | 项目 | 链接 |
 |------|------|
 | 本项目 Github | https://github.com/DearXuan7392/ReButchercraft |
